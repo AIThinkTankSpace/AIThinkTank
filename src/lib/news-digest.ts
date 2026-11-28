@@ -15,6 +15,18 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-11-28",
+    headline: "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  },
+  {
+    date: "2026-11-26",
+    headline: "42 state AGs are trying to stop Character.AI from selling users’ chats",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+  },
+  {
     date: "2026-11-26",
     headline: "Nvidia hits pause on chip shipments to Southeast Asia",
     audiences: ["ai-for-corporates"],
@@ -73,18 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
   },
 ];
 

@@ -16,6 +16,18 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
   {
     date: "2026-11-28",
+    headline: "Anthropic denies that Claude is ‘trained to sabotage work’",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  },
+  {
+    date: "2026-11-28",
+    headline: "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  },
+  {
+    date: "2026-11-28",
     headline: "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -73,18 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
   },
 ];
 

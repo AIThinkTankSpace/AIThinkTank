@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-11-30",
+    headline: "New AI-driven chemistry discovery points the way to ‘alien science’",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  },
+  {
+    date: "2026-11-30",
+    headline: "Google backtracks on controversial AI training policy",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  },
+  {
+    date: "2026-11-30",
+    headline: "Nvidia tightens chip controls with new hires and tracking requirements",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  },
+  {
+    date: "2026-11-30",
+    headline: "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  },
+  {
+    date: "2026-11-30",
+    headline: "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  },
+  {
     date: "2026-11-28",
     headline: "Anthropic denies that Claude is ‘trained to sabotage work’",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "The Download: AI swamping open records, and firefighting for permafrost",
     audiences: ["ai-for-teens", "ai-for-corporates"],
     link: "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "AI is straining America’s open records systems",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "Backblaze explains why it's sharing customer information with advertisers",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-  },
-  {
-    date: "2026-11-26",
-    headline: "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-  },
-  {
-    date: "2026-11-25",
-    headline: "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
   },
 ];
 

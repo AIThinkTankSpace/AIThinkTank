@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-03",
+    headline: "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  },
+  {
+    date: "2026-12-02",
+    headline: "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to…",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  },
+  {
+    date: "2026-12-02",
+    headline: "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  },
+  {
+    date: "2026-12-02",
+    headline: "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  },
+  {
+    date: "2026-12-02",
+    headline: "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  },
+  {
     date: "2026-12-01",
     headline: "You can now use Claude by talking to your Apple Watch",
     audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Google backtracks on controversial AI training policy",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-  },
-  {
-    date: "2026-11-30",
-    headline: "Nvidia tightens chip controls with new hires and tracking requirements",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-  },
-  {
-    date: "2026-11-30",
-    headline: "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-  },
-  {
-    date: "2026-11-30",
-    headline: "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-  },
-  {
-    date: "2026-11-28",
-    headline: "Anthropic denies that Claude is ‘trained to sabotage work’",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  },
-  {
-    date: "2026-11-28",
-    headline: "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
   },
 ];
 

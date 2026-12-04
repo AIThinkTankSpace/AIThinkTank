@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-04",
+    headline: "The biggest obstacle to runaway AI is paying for compute",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  },
+  {
+    date: "2026-12-03",
+    headline: "The most important indicator in AI hasn&#8217;t turned red yet",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  },
+  {
+    date: "2026-12-03",
+    headline: "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  },
+  {
+    date: "2026-12-03",
+    headline: "Huang explains why Nvidia banned Megaspeed in June 2025",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  },
+  {
     date: "2026-12-03",
     headline: "OpenAI reverses Cursor cutoff after new deal with SpaceX",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous…",
     audiences: ["ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-  },
-  {
-    date: "2026-12-01",
-    headline: "There&#8217;s a lot of open-source robotics data all of a sudden",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-  },
-  {
-    date: "2026-12-01",
-    headline: "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-  },
-  {
-    date: "2026-12-01",
-    headline: "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-  },
-  {
-    date: "2026-11-30",
-    headline: "New AI-driven chemistry discovery points the way to ‘alien science’",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-  },
-  {
-    date: "2026-11-30",
-    headline: "Google backtracks on controversial AI training policy",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
   },
 ];
 

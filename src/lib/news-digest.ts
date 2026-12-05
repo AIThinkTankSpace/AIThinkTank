@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-05",
+    headline: "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  },
+  {
+    date: "2026-12-05",
+    headline: "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+  },
+  {
     date: "2026-12-04",
     headline: "The biggest obstacle to runaway AI is paying for compute",
     audiences: ["ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to…",
     audiences: ["ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-  },
-  {
-    date: "2026-12-02",
-    headline: "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-  },
-  {
-    date: "2026-12-02",
-    headline: "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-  },
-  {
-    date: "2026-12-02",
-    headline: "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-  },
-  {
-    date: "2026-12-01",
-    headline: "You can now use Claude by talking to your Apple Watch",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-  },
-  {
-    date: "2026-12-01",
-    headline: "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous…",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
   },
 ];
 

@@ -16,6 +16,36 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
   {
     date: "2026-12-05",
+    headline: "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  },
+  {
+    date: "2026-12-05",
+    headline: "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "Here’s how AI is hijacking the drug industry from the inside",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  },
+  {
+    date: "2026-12-04",
+    headline: "Air-breathing engines are in a race for the lowest Earth orbits",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+  },
+  {
+    date: "2026-12-05",
+    headline: "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    audiences: ["ai-for-corporates"],
+    link: "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  },
+  {
+    date: "2026-12-05",
     headline: "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  },
-  {
-    date: "2026-12-03",
-    headline: "The most important indicator in AI hasn&#8217;t turned red yet",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-  },
-  {
-    date: "2026-12-03",
-    headline: "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-  },
-  {
-    date: "2026-12-03",
-    headline: "Huang explains why Nvidia banned Megaspeed in June 2025",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-  },
-  {
-    date: "2026-12-03",
-    headline: "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-  },
-  {
-    date: "2026-12-02",
-    headline: "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to…",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
   },
 ];
 

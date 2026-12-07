@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-07",
+    headline: "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT…",
+    audiences: ["ai-for-kids", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  },
+  {
+    date: "2026-12-07",
+    headline: "Cohere updates its open source transcription model, launches a nano version",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  },
+  {
+    date: "2026-12-07",
+    headline: "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  },
+  {
+    date: "2026-12-06",
+    headline: "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  },
+  {
+    date: "2026-12-06",
+    headline: "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  },
+  {
     date: "2026-12-05",
     headline: "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "The biggest obstacle to runaway AI is paying for compute",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
   },
 ];
 

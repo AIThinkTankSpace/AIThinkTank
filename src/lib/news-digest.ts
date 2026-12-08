@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-08",
+    headline: "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  },
+  {
+    date: "2026-12-08",
+    headline: "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+  },
+  {
+    date: "2026-12-08",
+    headline: "Nori launches an AI agent to help families manage their everyday lives",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  },
+  {
+    date: "2026-12-08",
+    headline: "Nvidia keeps finding out about chip diversion from journalists",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  },
+  {
+    date: "2026-12-08",
+    headline: "Roblox brings its AI game creation tool Build to the US",
+    audiences: ["ai-for-kids"],
+    link: "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  },
+  {
     date: "2026-12-07",
     headline: "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT…",
     audiences: ["ai-for-kids", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     audiences: ["ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "Here’s how AI is hijacking the drug industry from the inside",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-  },
-  {
-    date: "2026-12-04",
-    headline: "Air-breathing engines are in a race for the lowest Earth orbits",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-  },
-  {
-    date: "2026-12-05",
-    headline: "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    audiences: ["ai-for-corporates"],
-    link: "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-  },
-  {
-    date: "2026-12-05",
-    headline: "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-  },
-  {
-    date: "2026-12-05",
-    headline: "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
   },
 ];
 

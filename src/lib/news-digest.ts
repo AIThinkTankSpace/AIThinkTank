@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-10",
+    headline: "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  },
+  {
+    date: "2026-12-10",
+    headline: "Google engineer resigns over ‘reckless pace of AI development’",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  },
+  {
+    date: "2026-12-10",
+    headline: "Gemini in Chrome can now automatically apply saved AI skills",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  },
+  {
+    date: "2026-12-10",
+    headline: "Instinct brings its AI agent to Google Messages with RCS support",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  },
+  {
+    date: "2026-12-10",
+    headline: "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+  },
+  {
     date: "2026-12-09",
     headline: "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
     audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-  },
-  {
-    date: "2026-12-08",
-    headline: "Nori launches an AI agent to help families manage their everyday lives",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-  },
-  {
-    date: "2026-12-08",
-    headline: "Nvidia keeps finding out about chip diversion from journalists",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-  },
-  {
-    date: "2026-12-08",
-    headline: "Roblox brings its AI game creation tool Build to the US",
-    audiences: ["ai-for-kids"],
-    link: "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-  },
-  {
-    date: "2026-12-07",
-    headline: "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT…",
-    audiences: ["ai-for-kids", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-  },
-  {
-    date: "2026-12-07",
-    headline: "Cohere updates its open source transcription model, launches a nano version",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
   },
 ];
 

@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-11",
+    headline: "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "Nvidia&#8217;s stock gives back its Huang bump entirely",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  },
+  {
     date: "2026-12-10",
     headline: "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-  },
-  {
-    date: "2026-12-09",
-    headline: "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-  },
-  {
-    date: "2026-12-09",
-    headline: "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-  },
-  {
-    date: "2026-12-09",
-    headline: "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-  },
-  {
-    date: "2026-12-08",
-    headline: "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-  },
-  {
-    date: "2026-12-08",
-    headline: "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
   },
 ];
 

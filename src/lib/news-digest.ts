@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-12",
+    headline: "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  },
+  {
+    date: "2026-12-12",
+    headline: "OpenAI reportedly sees major revenue slowdown",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  },
+  {
+    date: "2026-12-12",
+    headline: "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
+    audiences: ["ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+  },
+  {
+    date: "2026-12-11",
+    headline: "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+  },
+  {
     date: "2026-12-11",
     headline: "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     audiences: ["ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Google engineer resigns over ‘reckless pace of AI development’",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-  },
-  {
-    date: "2026-12-10",
-    headline: "Gemini in Chrome can now automatically apply saved AI skills",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  },
-  {
-    date: "2026-12-10",
-    headline: "Instinct brings its AI agent to Google Messages with RCS support",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-  },
-  {
-    date: "2026-12-10",
-    headline: "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-  },
-  {
-    date: "2026-12-09",
-    headline: "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  },
-  {
-    date: "2026-12-09",
-    headline: "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
   },
 ];
 

@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-13",
+    headline: "Claude users’ biggest request is AI safety",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  },
+  {
+    date: "2026-12-13",
+    headline: "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+  },
+  {
+    date: "2026-12-13",
+    headline: "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    audiences: ["ai-for-kids"],
+    link: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  },
+  {
+    date: "2026-12-12",
+    headline: "Researchers derailed AI cyberattacks with video games",
+    audiences: ["ai-for-kids"],
+    link: "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  },
+  {
+    date: "2026-12-12",
+    headline: "OpenAI’s new water and power numbers are missing the big picture",
+    audiences: ["ai-for-corporates"],
+    link: "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  },
+  {
     date: "2026-12-12",
     headline: "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "Nvidia&#8217;s stock gives back its Huang bump entirely",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-  },
-  {
-    date: "2026-12-10",
-    headline: "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  },
-  {
-    date: "2026-12-10",
-    headline: "Google engineer resigns over ‘reckless pace of AI development’",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
   },
 ];
 

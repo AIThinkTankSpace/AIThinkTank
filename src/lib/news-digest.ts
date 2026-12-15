@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-14",
+    headline: "Perplexity raises at $35B valuation with participation from Nvidia",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  },
+  {
+    date: "2026-12-14",
+    headline: "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  },
+  {
+    date: "2026-12-14",
+    headline: "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  },
+  {
+    date: "2026-12-14",
+    headline: "Google&#8217;s new Gemini agent takes on Muse and Instinct",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  },
+  {
+    date: "2026-12-14",
+    headline: "The AI clone economy",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+  },
+  {
     date: "2026-12-13",
     headline: "Claude users’ biggest request is AI safety",
     audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "OpenAI reportedly sees major revenue slowdown",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  },
-  {
-    date: "2026-12-12",
-    headline: "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
-    audiences: ["ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-  },
-  {
-    date: "2026-12-11",
-    headline: "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
   },
 ];
 

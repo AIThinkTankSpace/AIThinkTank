@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-15",
+    headline: "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  },
+  {
+    date: "2026-12-15",
+    headline: "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  },
+  {
+    date: "2026-12-15",
+    headline: "Nvidia is latest to challenge Jev with its first open weight decision model",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  },
+  {
+    date: "2026-12-15",
+    headline: "Will a cuter robot get physical AI into homes faster?",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  },
+  {
+    date: "2026-12-15",
+    headline: "AI agents are running into a busywork problem",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  },
+  {
     date: "2026-12-14",
     headline: "Perplexity raises at $35B valuation with participation from Nvidia",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
     audiences: ["ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-  },
-  {
-    date: "2026-12-13",
-    headline: "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    audiences: ["ai-for-kids"],
-    link: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-  },
-  {
-    date: "2026-12-12",
-    headline: "Researchers derailed AI cyberattacks with video games",
-    audiences: ["ai-for-kids"],
-    link: "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-  },
-  {
-    date: "2026-12-12",
-    headline: "OpenAI’s new water and power numbers are missing the big picture",
-    audiences: ["ai-for-corporates"],
-    link: "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-  },
-  {
-    date: "2026-12-12",
-    headline: "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  },
-  {
-    date: "2026-12-12",
-    headline: "OpenAI reportedly sees major revenue slowdown",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
   },
 ];
 

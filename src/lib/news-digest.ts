@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-16",
+    headline: "Ramp’s valuation nearly doubles in six months with $3B raise",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "Modernizing enterprise infrastructure for AI",
+    audiences: ["ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "Making data security an advantage in the AI era",
+    audiences: ["ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  },
+  {
     date: "2026-12-15",
     headline: "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
     audiences: ["ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-  },
-  {
-    date: "2026-12-14",
-    headline: "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-  },
-  {
-    date: "2026-12-14",
-    headline: "Google&#8217;s new Gemini agent takes on Muse and Instinct",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-  },
-  {
-    date: "2026-12-14",
-    headline: "The AI clone economy",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-  },
-  {
-    date: "2026-12-13",
-    headline: "Claude users’ biggest request is AI safety",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-  },
-  {
-    date: "2026-12-13",
-    headline: "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
   },
 ];
 

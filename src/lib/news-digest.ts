@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-17",
+    headline: "How Higgsfield built a fast-growing business around AI video",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "Google launches Titanium, its first dedicated frontier cyber model",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  },
+  {
+    date: "2026-12-16",
+    headline: "State AGs say they don’t need new laws to rein in frontier AI",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  },
+  {
     date: "2026-12-16",
     headline: "Ramp’s valuation nearly doubles in six months with $3B raise",
     audiences: ["ai-for-teens", "ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  },
-  {
-    date: "2026-12-15",
-    headline: "Nvidia is latest to challenge Jev with its first open weight decision model",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-  },
-  {
-    date: "2026-12-15",
-    headline: "Will a cuter robot get physical AI into homes faster?",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-  },
-  {
-    date: "2026-12-15",
-    headline: "AI agents are running into a busywork problem",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-  },
-  {
-    date: "2026-12-14",
-    headline: "Perplexity raises at $35B valuation with participation from Nvidia",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-  },
-  {
-    date: "2026-12-14",
-    headline: "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
   },
 ];
 

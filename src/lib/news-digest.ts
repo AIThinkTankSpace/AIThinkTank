@@ -15,6 +15,36 @@ export interface NewsItem {
  */
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-18",
+    headline: "Thinking Machines launches its real-time AI model in limited preview",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Mistral takes aim at China’s open AI dominance with two new models",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Claude will now let you trigger tasks and write emails by voice",
+    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "Nvidia&#8217;s board told to testify publicly about chip smuggling next year",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  },
+  {
     date: "2026-12-17",
     headline: "How Higgsfield built a fast-growing business around AI video",
     audiences: ["ai-for-corporates"],
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Adobe will let Photoshop and Lightroom users turn off generative AI",
     audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "Modernizing enterprise infrastructure for AI",
-    audiences: ["ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "Making data security an advantage in the AI era",
-    audiences: ["ai-for-corporates"],
-    link: "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  },
-  {
-    date: "2026-12-15",
-    headline: "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-  },
-  {
-    date: "2026-12-15",
-    headline: "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
   },
 ];
 

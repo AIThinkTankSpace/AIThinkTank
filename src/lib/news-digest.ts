@@ -16,6 +16,36 @@ export interface NewsItem {
 export const newsItems: NewsItem[] = [
   {
     date: "2026-12-18",
+    headline: "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  },
+  {
+    date: "2026-12-18",
+    headline: "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  },
+  {
+    date: "2026-12-18",
+    headline: "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  },
+  {
+    date: "2026-12-18",
+    headline: "OpenAI adds live video chat to ChatGPT",
+    audiences: ["ai-for-corporates"],
+    link: "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  },
+  {
+    date: "2026-12-17",
+    headline: "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+    audiences: ["ai-for-teens", "ai-for-corporates"],
+    link: "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+  },
+  {
+    date: "2026-12-18",
     headline: "Thinking Machines launches its real-time AI model in limited preview",
     audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -55,36 +85,6 @@ export const newsItems: NewsItem[] = [
     headline: "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
     audiences: ["ai-for-corporates"],
     link: "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-  },
-  {
-    date: "2026-12-17",
-    headline: "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "Google launches Titanium, its first dedicated frontier cyber model",
-    audiences: ["ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "State AGs say they don’t need new laws to rein in frontier AI",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "Ramp’s valuation nearly doubles in six months with $3B raise",
-    audiences: ["ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-  },
-  {
-    date: "2026-12-16",
-    headline: "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    audiences: ["ai-for-kids", "ai-for-teens", "ai-for-corporates"],
-    link: "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
   },
 ];
 

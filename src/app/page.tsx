@@ -1,6 +1,8 @@
 import Link from "next/link";
 import RoleChooser from "@/components/RoleChooser";
+import Image from "next/image";
 import { tipOfTheWeek } from "@/lib/roles";
+import { currentStep } from "@/lib/small-steps";
 
 const firstSteps = [
   {
@@ -43,6 +45,26 @@ export default function Home() {
           </p>
           <RoleChooser />
         </div>
+      </section>
+
+      {/* This week's small step */}
+      <section className="px-4 sm:px-6 pb-14">
+        <Link
+          href={`/small-steps/${currentStep.id}`}
+          className="group max-w-5xl mx-auto grid sm:grid-cols-2 overflow-hidden rounded-3xl bg-[#FBE6B5] text-[#1E2A44] hover:shadow-lg transition-shadow"
+        >
+          <div className="relative h-56 sm:h-auto sm:min-h-[300px]">
+            <Image src={currentStep.cover} alt="" fill sizes="(max-width: 640px) 100vw, 512px" className="object-cover" />
+          </div>
+          <div className="p-6 sm:p-10 flex flex-col justify-center">
+            <p className="text-base text-[#4D5B78] mb-2">This week&apos;s small step · 3 minutes</p>
+            <h2 className="text-3xl sm:text-4xl font-bold leading-tight mb-3">{currentStep.title}</h2>
+            <p className="text-lg text-[#4D5B78] mb-6">{currentStep.intro}</p>
+            <span className="self-start px-6 py-3 rounded-xl bg-[#1E2A44] text-white text-lg font-semibold group-hover:bg-[#2A3A5C]">
+              Start
+            </span>
+          </div>
+        </Link>
       </section>
 
       {/* Free first steps */}

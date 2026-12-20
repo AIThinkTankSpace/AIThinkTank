@@ -1,0 +1,61 @@
+.ss-page {
+  --ss-sky: #E6EDF3; --ss-sky-deep: #D3DFE9; --ss-ink: #1E2A44; --ss-ink-soft: #4D5B78;
+  --ss-marigold: #F2B134; --ss-marigold-soft: #FBE6B5; --ss-leaf: #2F7D5B; --ss-leaf-soft: #DCEFE5;
+  background: var(--ss-sky);
+  color: var(--ss-ink);
+  font-family: var(--font-rp-sans), system-ui, sans-serif;
+  padding: 24px 16px 48px;
+  min-height: 80vh;
+}
+.ss-shell {
+  max-width: 440px; margin: 0 auto; min-height: 640px;
+  display: flex; flex-direction: column;
+}
+@media (min-width: 640px) {
+  .ss-page { padding: 40px 16px 64px; }
+  .ss-shell { background: #F3F6F9; border: 12px solid var(--ss-ink); border-radius: 44px; padding: 8px 22px 24px; min-height: 760px; box-shadow: 0 40px 80px -40px rgba(30,42,68,.55); }
+}
+.ss-top { display: flex; align-items: center; gap: 12px; padding: 12px 0 14px; min-height: 48px; }
+.ss-bars { flex: 1; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5px; }
+.ss-bars i { height: 5px; border-radius: 3px; background: var(--ss-sky-deep); }
+.ss-bars i.on { background: var(--ss-ink); }
+.ss-back { font: inherit; font-size: 16px; color: var(--ss-ink-soft); background: none; border: 0; padding: 8px 4px; cursor: pointer; }
+.ss-screen { flex: 1; display: flex; flex-direction: column; animation: ss-in .35s ease both; }
+@keyframes ss-in { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ss-screen { animation: none; } }
+
+.ss-art { position: relative; height: 240px; border-radius: 24px; overflow: hidden; background: #fff; margin-bottom: 20px; }
+.ss-art img { object-fit: cover; }
+.ss-art-tall { height: 260px; }
+.ss-art-short { height: 210px; }
+.ss-caption { position: absolute; left: 12px; right: 12px; bottom: 12px; background: #fff; border-radius: 12px; padding: 8px 12px; text-align: center; font-family: var(--font-rp-serif), Georgia, serif; font-size: 20px; }
+.ss-caption span { background: var(--ss-marigold); padding: 0 6px; border-radius: 6px; }
+
+.ss-kicker { font-size: 16px; color: var(--ss-ink-soft); margin: 0 0 6px; }
+.ss-h1, .ss-h2 { font-family: var(--font-rp-serif), Georgia, serif; font-weight: 400; margin: 0 0 12px; }
+.ss-h1 { font-size: 36px; line-height: 1.08; }
+.ss-h2 { font-size: 30px; line-height: 1.15; }
+.ss-soft { font-size: 19px; line-height: 1.5; color: var(--ss-ink-soft); margin: 0; }
+.ss-num { font-family: var(--font-rp-hand), cursive; font-size: 30px; color: var(--ss-leaf); margin: 0 0 6px; }
+.ss-big { font-family: var(--font-rp-serif), Georgia, serif; font-size: 29px; line-height: 1.24; margin: 0; }
+.ss-grow { flex: 1; min-height: 24px; }
+.ss-quote { background: var(--ss-marigold-soft); border-radius: 26px 26px 26px 8px; padding: 24px 22px; font-family: var(--font-rp-serif), Georgia, serif; font-size: 27px; line-height: 1.25; margin: 14px 0 16px; }
+.ss-hand { font-family: var(--font-rp-hand), cursive; font-size: 26px; line-height: 1.2; color: var(--ss-ink-soft); margin: 14px 0 0; }
+.ss-prompt { background: #fff; border: 2px dashed var(--ss-sky-deep); border-radius: 18px; padding: 16px 18px; font-size: 19px; line-height: 1.45; margin: 14px 0 12px; }
+.ss-copy { align-self: flex-start; font: inherit; font-size: 17px; font-weight: 700; background: #fff; color: var(--ss-ink); border: 2px solid var(--ss-ink); border-radius: 12px; padding: 10px 16px; cursor: pointer; }
+
+.ss-btn { display: block; width: 100%; text-align: center; font: inherit; font-size: 19px; font-weight: 700; border: 0; border-radius: 18px; padding: 17px; cursor: pointer; background: var(--ss-ink); color: #fff; text-decoration: none; }
+.ss-btn:hover { background: #2A3A5C; }
+.ss-btn-sun { background: var(--ss-marigold); color: var(--ss-ink); }
+.ss-btn-sun:hover { background: #E8A520; }
+.ss-btn-ghost { background: transparent; color: var(--ss-ink-soft); font-weight: 400; padding: 12px; margin-top: 4px; }
+.ss-btn-ghost:hover { background: transparent; text-decoration: underline; }
+.ss-page button:focus-visible, .ss-page a:focus-visible { outline: 3px solid var(--ss-marigold); outline-offset: 3px; }
+.ss-fine { font-size: 15px; color: var(--ss-ink-soft); margin: 10px 0 0; text-align: center; }
+
+.ss-center { text-align: center; }
+.ss-screen > p.ss-center { font-size: 19px; line-height: 1.5; margin: 0; }
+.ss-track { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; margin: 18px 0 4px; }
+.ss-track span { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--ss-sky-deep); background: #fff; }
+.ss-track span.ok { background: var(--ss-leaf); border-color: var(--ss-leaf); }
+.ss-screen > p.ss-next { font-size: 17px; margin-bottom: 12px; }

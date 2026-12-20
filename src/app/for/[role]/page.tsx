@@ -5,6 +5,9 @@ import { Young_Serif, Atkinson_Hyperlegible, Caveat } from "next/font/google";
 import { rolePages, rolePageIds } from "@/lib/role-pages";
 import PracticeChat from "@/components/role/PracticeChat";
 import CopyButton from "@/components/role/CopyButton";
+import WorryPicker from "@/components/role/WorryPicker";
+import FeelingCheck from "@/components/role/FeelingCheck";
+import { Teacup, Envelope, Pencil, Calendar, Plant, House, SpeechQuestion, Sparkle, Heart } from "@/components/role/Doodles";
 import "./role-page.css";
 
 const serif = Young_Serif({ weight: "400", subsets: ["latin"], variable: "--font-rp-serif", display: "swap" });
@@ -37,6 +40,12 @@ export default async function RolePage({ params }: { params: Promise<{ role: str
 
   return (
     <div className={`rp ${serif.variable} ${sans.variable} ${hand.variable}`}>
+      <div className="rp-scene">
+        <Teacup className="rp-doodle" style={{ width: 130, left: "37%", top: 590, transform: "rotate(-8deg)" }} />
+        <Plant className="rp-doodle rp-doodle-wide" style={{ width: 128, left: "44%", top: 40, transform: "rotate(6deg)" }} />
+        <Sparkle className="rp-doodle rp-doodle-wide" style={{ width: 54, right: "6%", top: 70 }} />
+        <Sparkle className="rp-doodle rp-doodle-wide" style={{ width: 35, left: "47%", top: 520 }} />
+        <Heart className="rp-doodle rp-doodle-wide" style={{ width: 74, right: "4%", top: 560, transform: "rotate(10deg)" }} />
       <div className="rp-wrap">
         <div className="rp-hero">
           <div>
@@ -59,8 +68,22 @@ export default async function RolePage({ params }: { params: Promise<{ role: str
           </div>
         </div>
       </div>
+      </div>
+
+      <section className="rp-band rp-band-sun">
+        <SpeechQuestion className="rp-doodle" style={{ width: 192, right: "6%", top: 40, transform: "rotate(6deg)" }} />
+        <Sparkle className="rp-doodle rp-doodle-wide" style={{ width: 45, left: "4%", bottom: 50 }} />
+        <div className="rp-wrap">
+          <h2>What worries you about AI?</h2>
+          <p className="rp-intro">Many people feel the same. Tap the one that is most true for you.</p>
+          <WorryPicker worries={page.worries} role={page.id} />
+        </div>
+      </section>
 
       <section className="rp-band rp-band-ink">
+        <Sparkle className="rp-doodle" style={{ width: 48, right: "8%", top: 60 }} />
+        <Sparkle className="rp-doodle rp-doodle-wide" style={{ width: 29, right: "14%", top: 110 }} />
+        <Sparkle className="rp-doodle rp-doodle-wide" style={{ width: 38, left: "3%", bottom: 60 }} />
         <div className="rp-wrap">
           <h2>Your small steps</h2>
           <p className="rp-intro">Do one step at a time. Come back when you are ready for the next.</p>
@@ -78,6 +101,9 @@ export default async function RolePage({ params }: { params: Promise<{ role: str
       </section>
 
       <section className="rp-band">
+        <Envelope className="rp-doodle rp-doodle-wide" style={{ width: 100, left: "1%", bottom: 8, transform: "rotate(-10deg)" }} />
+        <Calendar className="rp-doodle rp-doodle-wide" style={{ width: 144, right: "3%", bottom: 40, transform: "rotate(8deg)" }} />
+        <Pencil className="rp-doodle rp-doodle-wide" style={{ width: 192, left: "40%", bottom: 24, transform: "rotate(-4deg)" }} />
         <div className="rp-wrap rp-helps">
           <div>
             <h2>Three everyday helps</h2>
@@ -112,6 +138,8 @@ export default async function RolePage({ params }: { params: Promise<{ role: str
 
       {page.family && (
         <section className="rp-band rp-band-leaf">
+          <House className="rp-doodle" style={{ width: 150, right: "3%", bottom: 24, transform: "rotate(4deg)" }} />
+          <Heart className="rp-doodle rp-doodle-wide" style={{ width: 64, left: "46%", bottom: 40 }} />
           <div className="rp-wrap rp-child">
             <div className="rp-fridge">
               <h3>Our AI rules</h3>
@@ -134,9 +162,12 @@ export default async function RolePage({ params }: { params: Promise<{ role: str
       )}
 
       <section className="rp-end">
+        <Teacup className="rp-doodle rp-doodle-wide" style={{ width: 134, left: "8%", top: 70, transform: "rotate(6deg)" }} />
+        <Plant className="rp-doodle rp-doodle-wide" style={{ width: 112, right: "9%", bottom: 60 }} />
         <div className="rp-wrap">
-          <h2>{page.end.title}</h2>
-          <p>{page.end.text}</p>
+          <h2>How do you feel now?</h2>
+          <FeelingCheck feelings={page.feelings} role={page.id} />
+          <p className="rp-end-text">{page.end.text}</p>
           <Link className="rp-btn" href="/#tip">See this week&apos;s tip</Link>
           <p className="rp-end-links">
             Not a {page.roleName.toLowerCase()}? <Link href="/">Choose another role</Link>.

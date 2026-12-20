@@ -10,6 +10,7 @@ export interface Role {
   id: string;
   name: string;
   intro: string;
+  page?: string; // simple-English role page, when ready
   links: RoleLink[];
 }
 
@@ -18,6 +19,7 @@ export const roles: Role[] = [
     id: "parent",
     name: "Parent",
     intro: "Help your child use AI safely, without needing to be an expert.",
+    page: "/for/parent",
     links: [
       { label: "Is ChatGPT safe for my child?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
       { label: "How to set safety controls on AI apps", href: "/ai-for-kids/parental-controls-for-ai-apps" },

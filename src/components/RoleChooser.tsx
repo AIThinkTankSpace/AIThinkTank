@@ -73,6 +73,16 @@ export default function RoleChooser() {
         <div className="mt-6 text-left bg-white border border-stone-200 rounded-2xl p-5 sm:p-6" aria-live="polite">
           <p className="text-sm font-medium text-teal-800 mb-1">For you: {shown.name}</p>
           <p className="text-lg text-stone-800 mb-4">{shown.intro}</p>
+          {shown.page && (
+            <Link
+              href={shown.page}
+              onClick={() => track("role_link_click", { role: shown.id, link: shown.page! })}
+              className="flex items-center justify-between gap-3 px-4 py-4 mb-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-lg font-semibold transition-colors"
+            >
+              <span>Read your simple guide</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
           <ul className="space-y-2">
             {shown.links.map((l) => (
               <li key={l.href + l.label}>
@@ -88,7 +98,7 @@ export default function RoleChooser() {
             ))}
           </ul>
           <p className="mt-4 text-sm text-stone-500">
-            More pages for you are coming. All free, no sign-up.
+            {shown.page ? "All free, no sign-up." : "More pages for you are coming. All free, no sign-up."}
           </p>
         </div>
       )}

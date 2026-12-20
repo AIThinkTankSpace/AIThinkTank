@@ -85,7 +85,7 @@ export default function Home() {
       </section>
 
       {/* Tip of the week */}
-      <section className="px-4 sm:px-6 pb-14">
+      <section id="tip" className="px-4 sm:px-6 pb-14 scroll-mt-24">
         <div className="max-w-5xl mx-auto bg-white border border-stone-200 rounded-2xl p-6 sm:p-8">
           <p className="text-sm text-stone-500 mb-1">Tip of the week · {tipOfTheWeek.date}</p>
           <h2 className="text-2xl font-bold text-stone-900 mb-4">{tipOfTheWeek.title}</h2>

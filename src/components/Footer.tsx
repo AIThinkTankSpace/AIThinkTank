@@ -38,25 +38,6 @@ export default function Footer() {
               <li><a href="https://www.youtube.com/@AI-Think-Tank-Space" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">YouTube Channel</a></li>
             </ul>
           </div>
-
-          {/* Newsletter */}
-          <div>
-            <h4 className="text-teal-400 text-xs font-semibold mb-4 uppercase tracking-widest">Stay Updated</h4>
-            <p className="text-sm text-gray-500 mb-3">Get one good AI insight per week. No spam, ever.</p>
-            <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-              <input
-                type="email"
-                placeholder="your@email.com"
-                className="flex-1 px-3 py-2 bg-gray-900 border border-gray-800 rounded-lg text-sm text-white placeholder-gray-600 focus:outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500/20 transition-colors"
-              />
-              <button
-                type="submit"
-                className="px-4 py-2 bg-teal-600 text-white text-sm font-medium rounded-lg hover:bg-teal-500 transition-colors"
-              >
-                Join
-              </button>
-            </form>
-          </div>
         </div>
 
         <div className="border-t border-gray-800/50 mt-12 pt-6 text-center text-sm text-gray-600">

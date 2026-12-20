@@ -3,7 +3,6 @@ import Image from "next/image";
 import { hubConfigs } from "@/lib/hub-config";
 import { getArticlesByCategory, type Category } from "@/lib/articles";
 import { getInteractivesByCategory } from "@/lib/interactive-config";
-import NewsletterCTA from "@/components/NewsletterCTA";
 
 const hubOrder: Category[] = ["ai-for-kids", "ai-for-teens", "ai-for-corporates"];
 
@@ -130,9 +129,9 @@ export default function Home() {
               <div className="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center mb-4">
                 <svg className="w-5 h-5 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
               </div>
-              <h3 className="font-semibold text-gray-900 mb-2">100% Free</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">Free to read</h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                No paywalls, no gated content. AI literacy is a right, not a privilege.
+                Every guide and game on this site is free. No sign-up needed.
               </p>
             </div>
             <div className="bg-white rounded-xl p-6 border border-gray-100 hover:shadow-md hover:shadow-teal-50 transition-shadow">
@@ -157,12 +156,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <section className="py-16">
-        <div className="max-w-2xl mx-auto px-4 sm:px-6">
-          <NewsletterCTA />
-        </div>
-      </section>
     </>
   );
 }

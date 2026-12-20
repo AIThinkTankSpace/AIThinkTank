@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import NewsletterCTA from "@/components/NewsletterCTA";
 
 export const metadata: Metadata = {
   title: "About AI Think Tank",
@@ -106,11 +105,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-12 bg-gray-50/50">
-        <div className="max-w-2xl mx-auto px-4 sm:px-6">
-          <NewsletterCTA />
-        </div>
-      </section>
     </>
   );
 }

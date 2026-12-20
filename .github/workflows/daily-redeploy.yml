@@ -1,10 +1,8 @@
 name: Daily News Update & Redeploy
 
 on:
-  schedule:
-    # Runs at 6:00 AM UTC every day (11:30 AM IST)
-    - cron: '0 6 * * *'
-  workflow_dispatch: # Allow manual trigger
+  # Daily schedule turned off (Dec 2026): the news feed is no longer shown on the site.
+  workflow_dispatch: # Manual trigger only
 
 jobs:
   update-news-and-deploy:

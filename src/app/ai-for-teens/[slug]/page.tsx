@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getArticleBySlug, getArticlesByCategory } from "@/lib/articles";
 import { hubConfigs } from "@/lib/hub-config";
-import NewsletterCTA from "@/components/NewsletterCTA";
 import ShareButton from "@/components/ShareButton";
 import CrossPromoStrip from "@/components/CrossPromoStrip";
 import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/JsonLd";
@@ -114,11 +113,6 @@ export default async function ArticlePage({
         <CrossPromoStrip index={1} />
       </div>
 
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-2xl mx-auto px-4 sm:px-6">
-          <NewsletterCTA category={CATEGORY} />
-        </div>
-      </section>
     </>
   );
 }

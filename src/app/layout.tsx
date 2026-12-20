@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | AI Think Tank",
   },
   description:
-    "51 free guides + 24 interactive tools to learn AI — for curious kids, ambitious teens, and busy professionals. No jargon, no signup wall. Updated daily.",
+    "51 free guides + 24 interactive tools to learn AI — for curious kids, ambitious teens, and busy professionals. No jargon, no sign-up needed.",
   keywords: [
     "AI for kids",
     "AI for teens",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "AI Think Tank",
     title: "AI Think Tank — Free AI Learning for Kids, Teens & Pros",
     description:
-      "51 free guides + 24 interactive tools to learn AI — for kids, teens, and professionals. No jargon, no signup wall. Updated daily.",
+      "51 free guides + 24 interactive tools to learn AI — for kids, teens, and professionals. No jargon, no sign-up needed.",
     images: [
       {
         url: "/og-default.png",

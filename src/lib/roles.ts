@@ -1,0 +1,107 @@
+// "I am a…" roles for the homepage. Each role shows 3 free starting points.
+// Links point to existing guides for now; role pages come later.
+
+export interface RoleLink {
+  label: string;
+  href: string;
+}
+
+export interface Role {
+  id: string;
+  name: string;
+  intro: string;
+  links: RoleLink[];
+}
+
+export const roles: Role[] = [
+  {
+    id: "parent",
+    name: "Parent",
+    intro: "Help your child use AI safely, without needing to be an expert.",
+    links: [
+      { label: "Is ChatGPT safe for my child?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
+      { label: "How to set safety controls on AI apps", href: "/ai-for-kids/parental-controls-for-ai-apps" },
+      { label: "Homework and AI: what is fair?", href: "/ai-for-teens/ai-for-homework-without-cheating" },
+    ],
+  },
+  {
+    id: "teacher",
+    name: "Teacher",
+    intro: "Explain AI to your class and set fair rules for homework.",
+    links: [
+      { label: "How to explain AI to a child", href: "/ai-for-kids/how-to-explain-ai-to-a-10-year-old" },
+      { label: "Homework and AI: what is fair?", href: "/ai-for-teens/ai-for-homework-without-cheating" },
+      { label: "Free tool: is this AI use OK?", href: "/tools/homework-zone" },
+    ],
+  },
+  {
+    id: "student",
+    name: "Student (Class 11 or older)",
+    intro: "Use AI to study better, not to skip the learning.",
+    links: [
+      { label: "How to use ChatGPT for studying", href: "/ai-for-teens/how-to-use-chatgpt-for-studying" },
+      { label: "Free tool: is this AI use OK?", href: "/tools/homework-zone" },
+      { label: "Jobs that AI is creating", href: "/ai-for-teens/ai-careers-that-will-exist-by-2030" },
+    ],
+  },
+  {
+    id: "grandparent",
+    name: "Grandparent or carer",
+    intro: "Understand what the children around you are using.",
+    links: [
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
+      { label: "Is ChatGPT safe for children?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
+      { label: "AI and screen time", href: "/ai-for-kids/ai-and-screen-time-finding-the-balance" },
+    ],
+  },
+  {
+    id: "office-worker",
+    name: "Office worker",
+    intro: "Save time on everyday tasks like emails and notes.",
+    links: [
+      { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
+      { label: "AI tools anyone at work can use", href: "/ai-for-corporates/ai-tools-any-manager-can-use-today" },
+      { label: "AI and jobs: what will really change?", href: "/ai-for-corporates/ai-and-jobs-what-will-actually-change" },
+    ],
+  },
+  {
+    id: "government-employee",
+    name: "Government employee",
+    intro: "Use AI carefully, and keep private information safe.",
+    links: [
+      { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
+      { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
+    ],
+  },
+  {
+    id: "business-owner",
+    name: "Shop or business owner",
+    intro: "Small, low-cost ways AI can help your business.",
+    links: [
+      { label: "AI tools you can use today", href: "/ai-for-corporates/ai-tools-any-manager-can-use-today" },
+      { label: "Common AI mistakes to avoid", href: "/ai-for-corporates/ai-mistakes-companies-make-and-how-to-avoid-them" },
+      { label: "Keeping customer data safe", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
+    ],
+  },
+  {
+    id: "retired",
+    name: "Retired person",
+    intro: "Learn what AI is, at your own pace.",
+    links: [
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
+      { label: "How to explain AI to a child", href: "/ai-for-kids/how-to-explain-ai-to-a-10-year-old" },
+      { label: "Is ChatGPT safe for children?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
+    ],
+  },
+];
+
+export const tipOfTheWeek = {
+  date: "20 December 2026",
+  title: "Ask AI to explain a long letter",
+  steps: [
+    "Copy the text of a long letter or notice.",
+    "Paste it into an AI app and type: \"Explain this in 5 short sentences.\"",
+    "Never paste bank, card or ID numbers.",
+  ],
+};

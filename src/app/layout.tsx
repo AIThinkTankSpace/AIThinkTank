@@ -8,11 +8,11 @@ import { WebsiteJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    default: "AI Think Tank — Free AI Learning for Kids, Teens & Pros",
+    default: "AI Think Tank — AI, Explained Kindly. Free Help for Parents, Teachers and Everyone",
     template: "%s | AI Think Tank",
   },
   description:
-    "51 free guides + 24 interactive tools to learn AI — for curious kids, ambitious teens, and busy professionals. No jargon, no sign-up needed.",
+    "Free, simple help with AI for parents, teachers, students and anyone who feels unsure about it. Safe AI games for kids. No sign-up needed.",
   keywords: [
     "AI for kids",
     "AI for teens",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.aithinktank.space",
     siteName: "AI Think Tank",
-    title: "AI Think Tank — Free AI Learning for Kids, Teens & Pros",
+    title: "AI Think Tank — AI, Explained Kindly. Free Help for Parents, Teachers and Everyone",
     description:
-      "51 free guides + 24 interactive tools to learn AI — for kids, teens, and professionals. No jargon, no sign-up needed.",
+      "Free, simple help with AI for parents, teachers, students and anyone who feels unsure about it. Safe AI games for kids. No sign-up needed.",
     images: [
       {
         url: "/og-default.png",

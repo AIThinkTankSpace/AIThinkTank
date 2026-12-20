@@ -121,3 +121,40 @@
   .rp-typing span { animation: none; opacity: 1; }
 }
 .rp-end-links a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* doodles and participation (v3) */
+.rp-scene, .rp-band, .rp-end { position: relative; overflow: hidden; }
+.rp-doodle { position: absolute; color: #9DB3C8; pointer-events: none; z-index: 0; height: auto; }
+.rp-band-ink .rp-doodle { color: #5A6D93; }
+.rp-band-leaf .rp-doodle { color: #7DBA9C; }
+.rp-band-sun .rp-doodle { color: #D6A13F; }
+.rp-scene > .rp-wrap, .rp-band > .rp-wrap, .rp-end > .rp-wrap { position: relative; z-index: 1; }
+.rp-band-sun { background: var(--marigold-soft); }
+.rp-band-sun .rp-intro { color: #6B5320; }
+
+.rp-worry { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.rp-worry-chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.rp-worry-chip { font: inherit; font-size: 18px; background: var(--paper); color: var(--ink); border: 2px solid transparent; border-radius: 999px; padding: 12px 20px; cursor: pointer; text-align: left; }
+.rp-worry-chip:hover { border-color: var(--marigold); }
+.rp-worry-chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.rp-worry-reply { background: var(--paper); border-radius: 28px 28px 28px 8px; padding: 28px 30px; min-height: 180px; display: flex; flex-direction: column; justify-content: center; }
+.rp-worry-you { margin: 0 0 10px; color: var(--ink-soft); font-size: 17px; }
+.rp-worry-answer { margin: 0; font-family: var(--font-rp-serif), Georgia, serif; font-size: 26px; line-height: 1.3; }
+.rp-worry-wait { margin: 0; font-size: 32px; color: #A07A2A; text-align: center; }
+
+.rp-end h2 { margin-bottom: 30px; }
+.rp-faces { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+.rp-face { font: inherit; font-size: 17px; background: var(--paper); color: var(--ink); border: 2px solid transparent; border-radius: 24px; padding: 18px 22px 14px; width: 150px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.rp-face:hover { border-color: var(--marigold); }
+.rp-face[aria-pressed="true"] { background: var(--marigold); }
+.rp-face-svg { width: 64px; height: 64px; color: var(--ink); }
+.rp-face-reply { min-height: 32px; font-family: var(--font-rp-serif), Georgia, serif; font-size: 24px; max-width: 32ch; margin: 26px auto 10px !important; color: var(--ink) !important; }
+.rp-end .rp-end-text { margin-top: 30px; }
+
+@media (max-width: 880px) {
+  .rp-worry { grid-template-columns: 1fr; gap: 24px; }
+  .rp-doodle-wide { display: none; }
+  .rp-doodle { opacity: 0.6; }
+  .rp-worry-answer { font-size: 22px; }
+}
+.rp-fridge ol { list-style: decimal; }

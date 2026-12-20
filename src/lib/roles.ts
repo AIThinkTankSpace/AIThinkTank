@@ -16,14 +16,14 @@ export interface Role {
 
 export const roles: Role[] = [
   {
-    id: "parent",
-    name: "Parent",
-    intro: "Help your child use AI safely, without needing to be an expert.",
-    page: "/for/parent",
+    id: "homemaker",
+    name: "Homemaker",
+    intro: "Use AI for everyday jobs at home, at your own pace.",
+    page: "/for/homemaker",
     links: [
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
       { label: "Is ChatGPT safe for my child?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
       { label: "How to set safety controls on AI apps", href: "/ai-for-kids/parental-controls-for-ai-apps" },
-      { label: "Homework and AI: what is fair?", href: "/ai-for-teens/ai-for-homework-without-cheating" },
     ],
   },
   {

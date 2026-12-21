@@ -46,6 +46,47 @@ export function markDone(id: string) {
   } catch {}
 }
 
+// Scores: the first try and the latest try of each exercise
+export type Score = { first: number; last: number; of: number };
+const SCORES = "aitt-path-office-scores";
+
+function readScores() {
+  try {
+    return localStorage.getItem(SCORES) || "{}";
+  } catch {
+    return "{}";
+  }
+}
+
+function parseScores(raw: string): Record<string, Score | undefined> {
+  try {
+    return JSON.parse(raw) ?? {};
+  } catch {
+    return {};
+  }
+}
+
+export function useScores() {
+  return parseScores(useSyncExternalStore(subscribe, readScores, () => "{}"));
+}
+
+export function saveScore(id: string, got: number, of: number) {
+  const all = parseScores(readScores());
+  all[id] = { first: all[id]?.first ?? got, last: got, of };
+  try {
+    localStorage.setItem(SCORES, JSON.stringify(all));
+    window.dispatchEvent(new Event(EVENT));
+  } catch {}
+}
+
+export function clearProgress() {
+  try {
+    localStorage.removeItem(KEY);
+    localStorage.removeItem(SCORES);
+    window.dispatchEvent(new Event(EVENT));
+  } catch {}
+}
+
 export function track(name: string, params: Record<string, string>) {
   if (typeof window !== "undefined" && typeof window.gtag === "function") {
     window.gtag("event", name, { path: "office-and-bank-staff", ...params });

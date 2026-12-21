@@ -4,17 +4,12 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { PathStep } from "@/lib/paths/office";
-import { markDone, track, useDoneSteps } from "./progress";
+import StepDone, { type StepPlace } from "./StepDone";
+import { markDone, track } from "./progress";
 
-interface Props {
+interface Props extends StepPlace {
   step: PathStep;
   level: string;
-  // Step ids of this level, in order
-  ids: string[];
-  home: string;
-  next?: { href: string; title: string };
-  // Shown after the last step, once every step is done ("always" skips that check)
-  end: { always?: boolean; note?: string; main: { href: string; label: string }; other: { href: string; label: string } };
 }
 
 function CopyPrompt({ text }: { text: string }) {
@@ -68,8 +63,6 @@ function Puzzle({ puzzle }: { puzzle: NonNullable<PathStep["puzzle"]> }) {
 export default function PathStepFlow({ step, level, ids, home, next, end }: Props) {
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const all = useDoneSteps();
-  const done = ids.filter((id) => all.includes(id));
   const total = ids.length;
 
   function go(n: number) {
@@ -180,33 +173,7 @@ export default function PathStepFlow({ step, level, ids, home, next, end }: Prop
           </>
         )}
 
-        {i === 3 && (
-          <>
-            <h2 className="ss-num">Now you can say</h2>
-            <blockquote className="ss-quote">“{step.say}”</blockquote>
-            <div className="ss-track" role="img" aria-label={`${done.length} of ${total} steps done`}>
-              {Array.from({ length: total }).map((_, n) => (
-                <span key={n} className={n < done.length ? "ok" : ""} />
-              ))}
-            </div>
-            <p className="ss-fine">{done.length} of {total} steps done. Saved on this device only.</p>
-            <div className="ss-grow" />
-            {next ? (
-              <>
-                <Link href={next.href} className="ss-btn">Next: {next.title}</Link>
-                <Link href={home} className="ss-btn ss-btn-ghost">That is enough for today</Link>
-              </>
-            ) : !end.always && done.length < total ? (
-              <Link href={home} className="ss-btn">See the steps you have left</Link>
-            ) : (
-              <>
-                {end.note && <p className="ss-soft pt-endnote">{end.note}</p>}
-                <Link href={end.main.href} className="ss-btn ss-btn-sun">{end.main.label}</Link>
-                <Link href={end.other.href} className="ss-btn ss-btn-ghost">{end.other.label}</Link>
-              </>
-            )}
-          </>
-        )}
+        {i === 3 && <StepDone say={step.say} ids={ids} home={home} next={next} end={end} />}
       </div>
     </div>
   );

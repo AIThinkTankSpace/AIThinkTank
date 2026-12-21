@@ -139,3 +139,51 @@
 @media (max-width: 640px) { .rk-all { grid-template-columns: repeat(2, 1fr); } }
 .hm-more { margin-top: 28px; background: var(--marigold); color: var(--ink); }
 .hm-more:hover { background: #E8A520; }
+
+/* Focus panel: tabs that open inside the panel, under the tapped picture */
+.rk .rk-panel.fp { background: none; padding: 0; border-radius: 0; }
+.fp-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0 26px; }
+.fp-tabs button { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 92px; padding: 12px 8px; border: 3px solid var(--ink); border-bottom: 0; border-radius: 22px 22px 0 0; background: var(--marigold-soft); color: var(--ink); font-weight: 700; line-height: 1.2; cursor: pointer; }
+.fp-tabs button:hover { background: var(--marigold); }
+.fp-tabs button[aria-selected="true"] { background: #fff; }
+/* The open tab joins the page below it */
+.fp-tabs button[aria-selected="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 5px; background: #fff; z-index: 1; }
+.fp-body { background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 34px 38px; min-height: 300px; }
+.fp-next { margin-top: 28px; }
+.fp-body h3 { font-family: var(--font-rp-serif), Georgia, serif; font-size: 25px; line-height: 1.2; margin-bottom: 8px; }
+.fp-soft { color: var(--ink-soft); }
+.fp-words { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; }
+.fp-words dt { font-family: var(--font-rp-serif), Georgia, serif; font-size: 25px; line-height: 1.2; }
+.fp-uses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 14px; }
+.fp-uses a { display: inline-block; padding: 8px 0; font-size: 16px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+.fp-rule { background: var(--marigold-soft); border-radius: 16px; padding: 16px 20px; margin-top: 18px; }
+.fp-prints { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.fp-shot { position: relative; height: 210px; background: var(--sky); border-radius: 16px; margin-bottom: 14px; }
+.fp-shot img { object-fit: contain; padding: 14px; }
+.fp-files { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.fp-files a { border: 2px solid var(--ink); border-radius: 12px; padding: 9px 16px; font-weight: 700; }
+.fp-files a:hover { background: var(--marigold-soft); }
+.fp-start { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+.fp-start .sp-btn { margin: 18px 0 10px; }
+.fp-levels li { padding: 13px 0; }
+.fp-levels li + li { border-top: 1px solid var(--sky-deep); }
+.fp-levels b { margin-right: 6px; }
+.fp-levels span { display: block; color: var(--ink-soft); font-size: 17px; }
+@media (max-width: 760px) {
+  .fp-tabs { gap: 5px; padding: 0 12px; }
+  .fp-tabs button { font-size: 14px; min-height: 88px; padding: 10px 2px; gap: 5px; border-radius: 15px 15px 0 0; }
+  .fp-body { padding: 24px 20px; }
+  .fp-words, .fp-uses, .fp-prints, .fp-start { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* Opened from the phone's home screen: no website menu or footer */
+@media (display-mode: standalone) { .sn, .sf { display: none; } }
+
+/* Policy pages */
+.pp { max-width: 44em; margin: 0 auto; padding: 56px 24px 88px; }
+.pp h2 { font-family: var(--font-rp-serif), Georgia, serif; font-size: 25px; line-height: 1.25; margin: 30px 0 8px; }
+.pp p + p { margin-top: 12px; }
+.pp a { text-decoration: underline; text-underline-offset: 3px; }
+.sf-legal { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.sf-legal a { text-decoration: underline; text-underline-offset: 3px; }
+.fp-levels a { text-decoration: underline; text-underline-offset: 3px; }

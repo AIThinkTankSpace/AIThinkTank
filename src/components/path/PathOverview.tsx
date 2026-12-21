@@ -1,24 +1,26 @@
 "use client";
 
 import Link from "next/link";
-import type { PathWeek } from "@/lib/paths/office";
+import type { PathOutline } from "@/lib/paths/office";
 import { track, useDoneSteps } from "./progress";
 
-export function StartButton({ weeks, home }: { weeks: PathWeek[]; home: string }) {
+// Opens the next free step. "levels" are the free levels, in order.
+export function StartButton({ levels, home }: { levels: PathOutline[][]; home: string }) {
   const done = useDoneSteps();
-  const steps = weeks.flatMap((w) => w.steps);
-  const next = steps.find((s) => !done.includes(s.id));
-  if (!next) {
-    return <a className="sp-btn hm-start" href="#desk-card">Get your desk card</a>;
+  for (const [n, weeks] of levels.entries()) {
+    const steps = weeks.flatMap((w) => w.steps);
+    const at = steps.findIndex((s) => !done.includes(s.id));
+    if (at < 0) continue;
+    return (
+      <Link className="sp-btn hm-start" href={`${home}/${steps[at].id}`}>
+        {done.length === 0 ? "Start step 1" : `Continue: Level ${n}, step ${at + 1}`}
+      </Link>
+    );
   }
-  return (
-    <Link className="sp-btn hm-start" href={`${home}/${next.id}`}>
-      {done.length === 0 ? "Start step 1" : `Continue: step ${steps.indexOf(next) + 1}`}
-    </Link>
-  );
+  return <Link className="sp-btn hm-start" href={`${home}/level-2`}>See Level 2</Link>;
 }
 
-export function StepList({ weeks, home }: { weeks: PathWeek[]; home: string }) {
+export function StepList({ weeks, home }: { weeks: PathOutline[]; home: string }) {
   const done = useDoneSteps();
   const steps = weeks.flatMap((w) => w.steps);
   return (

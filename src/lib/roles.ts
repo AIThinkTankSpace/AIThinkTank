@@ -43,7 +43,7 @@ export const roles: Role[] = [
     name: "Office or bank worker",
     intro: "Save time on everyday tasks like emails and notes.",
     page: "/for/office-and-bank-staff",
-    pageLabel: "Start here: 12 small free steps",
+    pageLabel: "Start here: small free steps",
     links: [
       { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
       { label: "AI tools anyone at work can use", href: "/ai-for-corporates/ai-tools-any-manager-can-use-today" },
@@ -55,7 +55,7 @@ export const roles: Role[] = [
     name: "Government employee",
     intro: "Use AI carefully, and keep private information safe.",
     page: "/for/office-and-bank-staff",
-    pageLabel: "Start here: 12 small free steps",
+    pageLabel: "Start here: small free steps",
     links: [
       { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
       { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
@@ -117,7 +117,7 @@ export const roles: Role[] = [
     name: "Lawyer",
     intro: "AI can invent a court case that never happened. Learn what to check, and what never to type.",
     page: "/for/office-and-bank-staff",
-    pageLabel: "Start here: 12 small free steps",
+    pageLabel: "Start here: small free steps",
     links: [
       { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
       { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
@@ -128,7 +128,7 @@ export const roles: Role[] = [
     name: "Accountant",
     intro: "AI can explain a rule or a formula, but it can get the sums wrong. Learn to use it with care.",
     page: "/for/office-and-bank-staff",
-    pageLabel: "Start here: 12 small free steps",
+    pageLabel: "Start here: small free steps",
     links: [
       { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
       { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
@@ -139,7 +139,7 @@ export const roles: Role[] = [
     name: "Insurance agent",
     intro: "Write clearer messages to customers, and keep their details safe.",
     page: "/for/office-and-bank-staff",
-    pageLabel: "Start here: 12 small free steps",
+    pageLabel: "Start here: small free steps",
     links: [
       { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
       { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },

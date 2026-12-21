@@ -1,12 +1,14 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { getPromoTargets, buildUtmUrl } from "@/lib/ecosystem-config";
 
 export default function FloatingPromoBar() {
   const [dismissed, setDismissed] = useState(true); // Start hidden, show after scroll
   const [currentIndex, setCurrentIndex] = useState(0);
   const targets = getPromoTargets();
+  const pathname = usePathname();
 
   useEffect(() => {
     // Check if user already dismissed in this session
@@ -34,7 +36,9 @@ export default function FloatingPromoBar() {
     return () => clearInterval(interval);
   }, [targets.length]);
 
-  if (dismissed || targets.length === 0) return null;
+  // Keep the homepage and the "For you" pages free of other offers
+  const quiet = pathname === "/" || pathname === "/for" || pathname.startsWith("/for/");
+  if (dismissed || targets.length === 0 || quiet) return null;
 
   const project = targets[currentIndex];
 

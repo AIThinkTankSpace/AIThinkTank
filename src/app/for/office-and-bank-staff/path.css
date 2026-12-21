@@ -51,3 +51,52 @@
   .pt-bubble { font-size: 23px; padding: 16px 18px; }
   .pt-bubble::after { left: 44px; }
 }
+
+/* Prompts to copy, and drafts with mistakes */
+.pt-prompt { background: #fff; border: 2px dashed var(--ss-sky-deep); border-radius: 18px; padding: 14px 16px; margin-top: 14px; display: flex; gap: 12px; align-items: flex-end; justify-content: space-between; }
+.pt-prompt p { font-size: 18px; line-height: 1.4; white-space: pre-line; overflow-wrap: anywhere; }
+.pt-prompt button { flex: none; min-width: 84px; font: inherit; font-size: 16px; font-weight: 700; background: #fff; color: var(--ss-ink); border: 2px solid var(--ss-ink); border-radius: 12px; padding: 9px 12px; cursor: pointer; }
+.pt-puzzle { display: grid; gap: 14px; margin-top: 16px; font-size: 18px; line-height: 1.45; }
+.pt-puzzle > div { background: #fff; border-radius: 16px; padding: 14px 16px; }
+.pt-puzzle > .pt-draft { border: 2px dashed var(--ss-sky-deep); }
+.pt-puzzle .ss-copy { justify-self: start; }
+.pt-puzzle ul { background: var(--ss-leaf-soft); border-radius: 16px; padding: 6px 16px; }
+.pt-puzzle li { padding: 9px 0; }
+.pt-puzzle li + li { border-top: 1px solid #fff; }
+.ss-screen > .pt-endnote { margin-bottom: 16px; }
+
+/* Levels, printables and the paid level */
+.pt-alt { background: var(--sky); }
+.pt-top { min-height: 60vh; }
+.pt-dark { background: var(--ink); color: #fff; }
+.pt-dark .sp-lede { color: #D3DFE9; }
+.pt-dark .sp-btn { background: var(--marigold); color: var(--ink); margin-top: 24px; }
+.pt-posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 24px; }
+.pt-posters li { display: grid; gap: 14px; justify-items: start; align-content: start; }
+.pt-posters img { width: 100%; height: auto; border-radius: 12px; }
+.pt-end > section { scroll-margin-top: 96px; }
+.pt-app ul { display: grid; gap: 6px; margin-top: 12px; }
+.pt-app .sp-btn { margin-top: 18px; }
+.pt-offer { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: start; padding-top: 64px; padding-bottom: 64px; }
+.pt-get { display: grid; gap: 10px; margin: 22px 0 26px; }
+.pt-get li { position: relative; padding-left: 32px; }
+.pt-get li::before { content: ""; position: absolute; left: 4px; top: 5px; width: 8px; height: 15px; border: solid var(--leaf); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.sp .pt-line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.sp .pt-line:hover { background: var(--marigold-soft); }
+.pt-buy { background: #fff; border-radius: 28px; padding: 32px; }
+.pt-price { font-weight: 700; font-size: 52px; line-height: 1.1; }
+.pt-two { display: grid; gap: 12px; margin-top: 20px; }
+.pt-two .sp-btn { text-align: center; }
+.pt-soon { background: var(--marigold-soft); border-radius: 14px; padding: 14px 16px; margin-top: 18px; }
+.pt-msg:not(:empty) { margin-top: 14px; font-weight: 700; }
+.pt-buy details { margin-top: 18px; }
+.sp .pt-buy summary { font-family: inherit; font-size: 18px; font-weight: 400; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; }
+.pt-buy form { display: grid; gap: 10px; margin-top: 8px; }
+.pt-buy input { font: inherit; border: 2px solid var(--ink); border-radius: 12px; padding: 12px 14px; width: 100%; }
+.pt-small { display: flex; gap: 18px; margin-top: 18px; font-size: 16px; }
+.pt-small a { text-decoration: underline; text-underline-offset: 3px; padding: 6px 0; }
+.pt-plain li { padding: 10px 0; }
+@media (max-width: 860px) {
+  .pt-offer { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; padding-bottom: 48px; }
+  .pt-posters { grid-template-columns: 1fr 1fr; gap: 18px; }
+}

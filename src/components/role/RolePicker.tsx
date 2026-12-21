@@ -3,7 +3,9 @@
 import { Fragment, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { focus } from "@/lib/focus";
 import { roles, type Role } from "@/lib/roles";
+import FocusPanel from "./FocusPanel";
 
 declare global {
   interface Window {
@@ -22,23 +24,29 @@ function Guides({ role }: { role: Role }) {
   return (
     <div
       id="role-guides"
-      className="rk-panel"
+      className={focus[role.id] ? "rk-panel fp" : "rk-panel"}
       // Bring the guides into view when they open below the fold
       ref={(el) => {
         const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         el?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
       }}
     >
-      <p>{role.intro}</p>
-      <ul className="sp-list">
-        {links.map((l) => (
-          <li key={l.href}>
-            <Link href={l.href} onClick={() => track("role_link_click", { role: role.id, link: l.href })}>
-              {l.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      {focus[role.id] ? (
+        <FocusPanel role={role.id} focus={focus[role.id]} />
+      ) : (
+        <>
+          <p>{role.intro}</p>
+          <ul className="sp-list">
+            {links.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} onClick={() => track("role_link_click", { role: role.id, link: l.href })}>
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   );
 }

@@ -8,17 +8,69 @@ import { markDone, track, useDoneSteps } from "./progress";
 
 interface Props {
   step: PathStep;
-  number: number;
-  total: number;
+  level: string;
+  // Step ids of this level, in order
+  ids: string[];
   home: string;
   next?: { href: string; title: string };
+  // Shown after the last step, once every step is done ("always" skips that check)
+  end: { always?: boolean; note?: string; main: { href: string; label: string }; other: { href: string; label: string } };
+}
+
+function CopyPrompt({ text }: { text: string }) {
+  const [copied, setCopied] = useState(false);
+  return (
+    <div className="pt-prompt">
+      <p>{text}</p>
+      <button
+        type="button"
+        onClick={() =>
+          navigator.clipboard?.writeText(text).then(
+            () => setCopied(true),
+            () => {},
+          )
+        }
+      >
+        {copied ? "Copied" : "Copy"}
+      </button>
+    </div>
+  );
+}
+
+function Puzzle({ puzzle }: { puzzle: NonNullable<PathStep["puzzle"]> }) {
+  const [shown, setShown] = useState(false);
+  return (
+    <div className="pt-puzzle">
+      {puzzle.source && (
+        <div>
+          <b>The real notice</b>
+          <p>{puzzle.source}</p>
+        </div>
+      )}
+      <div className="pt-draft">
+        <b>What AI wrote</b>
+        <p>{puzzle.draft}</p>
+      </div>
+      {shown ? (
+        <ul>
+          {puzzle.answers.map((a) => (
+            <li key={a}>{a}</li>
+          ))}
+        </ul>
+      ) : (
+        <button type="button" className="ss-copy" onClick={() => setShown(true)}>Show me the answers</button>
+      )}
+    </div>
+  );
 }
 
 // Four screens: a colleague asks, know, try, say.
-export default function PathStepFlow({ step, number, total, home, next }: Props) {
+export default function PathStepFlow({ step, level, ids, home, next, end }: Props) {
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const done = useDoneSteps();
+  const all = useDoneSteps();
+  const done = ids.filter((id) => all.includes(id));
+  const total = ids.length;
 
   function go(n: number) {
     setI(n);
@@ -54,7 +106,7 @@ export default function PathStepFlow({ step, number, total, home, next }: Props)
       <div className="ss-screen" key={i}>
         {i === 0 && (
           <>
-            <p className="ss-kicker">Step {number} of {total}</p>
+            <p className="ss-kicker">{level}, step {ids.indexOf(step.id) + 1} of {total}</p>
             <h1 className="ss-h2">{step.title}</h1>
             <div className="pt-ask">
               <p className="pt-bubble">{step.question}</p>
@@ -120,6 +172,8 @@ export default function PathStepFlow({ step, number, total, home, next }: Props)
           <>
             <h2 className="ss-num">Try this</h2>
             <p className="ss-big">{step.tryIt}</p>
+            {step.prompts?.map((p) => <CopyPrompt key={p} text={p} />)}
+            {step.puzzle && <Puzzle puzzle={step.puzzle} />}
             <div className="ss-grow" />
             <button type="button" className="ss-btn ss-btn-sun" onClick={() => finish("did_it")}>I did it</button>
             <button type="button" className="ss-btn ss-btn-ghost" onClick={() => finish("later")}>I will do it later</button>
@@ -142,8 +196,14 @@ export default function PathStepFlow({ step, number, total, home, next }: Props)
                 <Link href={next.href} className="ss-btn">Next: {next.title}</Link>
                 <Link href={home} className="ss-btn ss-btn-ghost">That is enough for today</Link>
               </>
+            ) : !end.always && done.length < total ? (
+              <Link href={home} className="ss-btn">See the steps you have left</Link>
             ) : (
-              <Link href={`${home}#desk-card`} className="ss-btn ss-btn-sun">Get your desk card</Link>
+              <>
+                {end.note && <p className="ss-soft pt-endnote">{end.note}</p>}
+                <Link href={end.main.href} className="ss-btn ss-btn-sun">{end.main.label}</Link>
+                <Link href={end.other.href} className="ss-btn ss-btn-ghost">{end.other.label}</Link>
+              </>
             )}
           </>
         )}

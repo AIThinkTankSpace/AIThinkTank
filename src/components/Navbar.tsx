@@ -2,94 +2,67 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { mainNav, moreNav, isCurrent, type NavItem } from "@/lib/nav";
+
+function trackMenu(item: string) {
+  if (typeof window !== "undefined" && typeof window.gtag === "function") {
+    window.gtag("event", "menu_click", { item });
+  }
+}
 
 export default function Navbar() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const step = mainNav[0];
+
+  const linkProps = (item: NavItem) => ({
+    href: item.href,
+    "aria-current": isCurrent(item, pathname) ? ("page" as const) : undefined,
+    onClick: () => {
+      trackMenu(item.label);
+      setOpen(false);
+    },
+  });
 
   return (
-    <nav className="bg-white/80 backdrop-blur-lg border-b border-teal-100/50 sticky top-0 z-50">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5">
-            <Image src="/logo.png" alt="AI Think Tank" width={44} height={44} className="rounded-lg" priority />
-            <span className="text-lg font-bold text-gray-900 tracking-tight">AI Think Tank</span>
-          </Link>
+    <nav className="sn" aria-label="Main menu" onKeyDown={(e) => e.key === "Escape" && setOpen(false)}>
+      <div className="sn-bar">
+        <Link href="/" className="sn-brand" aria-label="AI Think Tank home" onClick={() => setOpen(false)}>
+          <Image src="/icon.svg" alt="" width={42} height={42} unoptimized priority />
+          <span>
+            AI Think <span className="sn-tank">Tank</span>
+          </span>
+        </Link>
 
-          {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-1">
-            <Link
-              href="/ai-for-kids"
-              className="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 hover:text-teal-700 hover:bg-teal-50 transition-colors"
-            >
-              AI for Kids
+        <div className="sn-links">
+          {mainNav.map((item) => (
+            <Link key={item.href} {...linkProps(item)}>
+              {item.label}
             </Link>
-            <Link
-              href="/ai-for-teens"
-              className="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 hover:text-teal-700 hover:bg-teal-50 transition-colors"
-            >
-              AI for Teens
-            </Link>
-            <Link
-              href="/ai-for-corporates"
-              className="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 hover:text-teal-700 hover:bg-teal-50 transition-colors"
-            >
-              AI for Corporates
-            </Link>
-            <Link
-              href="/tools"
-              className="px-4 py-2 rounded-lg text-sm font-medium text-indigo-700 hover:text-indigo-900 hover:bg-indigo-50 transition-colors"
-            >
-              Tools
-            </Link>
-            <Link
-              href="/about"
-              className="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-colors"
-            >
-              About
-            </Link>
-          </div>
-
-          {/* Mobile menu button */}
-          <button
-            className="md:hidden p-2 text-gray-600 hover:text-teal-600 transition-colors"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle menu"
-          >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              {mobileMenuOpen ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              )}
-            </svg>
-          </button>
+          ))}
         </div>
 
-        {/* Mobile menu */}
-        {mobileMenuOpen && (
-          <div className="md:hidden pb-4 border-t border-teal-100/50">
-            <div className="flex flex-col gap-1 pt-3">
-              <Link href="/ai-for-kids" className="px-4 py-3 rounded-lg text-sm font-medium text-gray-600 hover:bg-teal-50 hover:text-teal-700" onClick={() => setMobileMenuOpen(false)}>
-                AI for Kids
-              </Link>
-              <Link href="/ai-for-teens" className="px-4 py-3 rounded-lg text-sm font-medium text-gray-600 hover:bg-teal-50 hover:text-teal-700" onClick={() => setMobileMenuOpen(false)}>
-                AI for Teens
-              </Link>
-              <Link href="/ai-for-corporates" className="px-4 py-3 rounded-lg text-sm font-medium text-gray-600 hover:bg-teal-50 hover:text-teal-700" onClick={() => setMobileMenuOpen(false)}>
-                AI for Corporates
-              </Link>
-              <Link href="/tools" className="px-4 py-3 rounded-lg text-sm font-medium text-indigo-700 hover:bg-indigo-50 hover:text-indigo-900" onClick={() => setMobileMenuOpen(false)}>
-                Tools
-              </Link>
-              <Link href="/about" className="px-4 py-3 rounded-lg text-sm font-medium text-gray-600 hover:bg-gray-50" onClick={() => setMobileMenuOpen(false)}>
-                About
-              </Link>
-            </div>
-          </div>
-        )}
+        <div className="sn-small">
+          <Link {...linkProps(step)} className="sn-step">
+            {step.label}
+          </Link>
+          <button type="button" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>
+            {open ? "Close" : "Menu"}
+          </button>
+        </div>
       </div>
+
+      {open && (
+        <div id="site-menu" className="sn-menu">
+          {[...mainNav, ...moreNav].map((item) => (
+            <Link key={item.href} {...linkProps(item)}>
+              {item.label}
+            </Link>
+          ))}
+        </div>
+      )}
     </nav>
   );
 }

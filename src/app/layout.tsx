@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./site.css";
+import { fontVariables } from "@/lib/fonts";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingPromoBar from "@/components/FloatingPromoBar";
@@ -35,15 +37,15 @@ export const metadata: Metadata = {
         url: "/og-default.png",
         width: 1200,
         height: 630,
-        alt: "AI Think Tank — Free AI learning for kids, teens, and professionals. 51 guides, 24 tools.",
+        alt: "AI Think Tank",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Think Tank — Free AI Learning",
+    title: "AI Think Tank — AI, Explained Kindly",
     description:
-      "51 free guides + 24 interactive tools. AI for kids, teens, and professionals. No jargon, no signup wall.",
+      "Simple help for anyone who feels unsure about AI. One small step at a time. No sign-up needed.",
     images: ["/og-default.png"],
   },
   robots: {
@@ -66,7 +68,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen flex flex-col bg-white">
+      <body className={`${fontVariables} min-h-screen flex flex-col bg-white`}>
         <GoogleAnalytics />
         <WebsiteJsonLd />
         <Navbar />

@@ -43,13 +43,13 @@ function Guides({ role }: { role: Role }) {
   );
 }
 
-// Eight picture cards. Tapping one opens its guides just below that row.
-export default function RolePicker() {
+// Picture cards. Tapping one opens its guides just below that row.
+export default function RolePicker({ first }: { first?: number }) {
   const [openId, setOpenId] = useState("");
 
   return (
-    <div className="rk">
-      {roles.map((r) => {
+    <div className={first ? "rk" : "rk rk-all"}>
+      {roles.slice(0, first).map((r) => {
         const open = r.id === openId;
         return (
           <Fragment key={r.id}>

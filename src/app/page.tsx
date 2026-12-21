@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import RolePicker from "@/components/role/RolePicker";
-import { tipOfTheWeek } from "@/lib/roles";
+import { roles, tipOfTheWeek } from "@/lib/roles";
 import { currentStep } from "@/lib/small-steps";
 
 export default function Home() {
@@ -39,7 +39,8 @@ export default function Home() {
         <div className="hm-wrap">
           <h2>Which one is most like you?</h2>
           <p>Tap a picture. We will show you where to start.</p>
-          <RolePicker />
+          <RolePicker first={8} />
+          <Link className="sp-btn hm-more" href="/for">See all {roles.length} people</Link>
         </div>
       </section>
 

@@ -134,3 +134,8 @@
 .rk-panel > p { font-size: 21px; margin-bottom: 6px; }
 .rk-panel :focus-visible { outline-color: var(--ink); }
 @media (max-width: 860px) { .rk { grid-template-columns: repeat(2, 1fr); gap: 14px; } .rk-name { padding: 11px 12px 13px; font-size: 18px; } .rk-panel { padding: 20px 20px 10px; } }
+.rk-all { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 1000px) { .rk-all { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .rk-all { grid-template-columns: repeat(2, 1fr); } }
+.hm-more { margin-top: 28px; background: var(--marigold); color: var(--ink); }
+.hm-more:hover { background: #E8A520; }

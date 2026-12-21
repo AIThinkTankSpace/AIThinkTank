@@ -38,26 +38,6 @@ export const roles: Role[] = [
     ],
   },
   {
-    id: "student",
-    name: "Student (Class 11 or older)",
-    intro: "Use AI to study better, not to skip the learning.",
-    links: [
-      { label: "How to use ChatGPT for studying", href: "/ai-for-teens/how-to-use-chatgpt-for-studying" },
-      { label: "Free tool: is this AI use OK?", href: "/tools/homework-zone" },
-      { label: "Jobs that AI is creating", href: "/ai-for-teens/ai-careers-that-will-exist-by-2030" },
-    ],
-  },
-  {
-    id: "grandparent",
-    name: "Grandparent or carer",
-    intro: "Understand what the children around you are using.",
-    links: [
-      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
-      { label: "Is ChatGPT safe for children?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
-      { label: "AI and screen time", href: "/ai-for-kids/ai-and-screen-time-finding-the-balance" },
-    ],
-  },
-  {
     id: "office-worker",
     name: "Office or bank worker",
     intro: "Save time on everyday tasks like emails and notes.",
@@ -92,13 +72,33 @@ export const roles: Role[] = [
     ],
   },
   {
-    id: "retired",
-    name: "Retired person",
-    intro: "Learn what AI is, at your own pace.",
+    id: "nurse",
+    name: "Nurse or health worker",
+    intro: "Understand what patients and families are asking AI, and keep patient details private.",
+    links: [
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
+      { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },
+      { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
+    ],
+  },
+  {
+    id: "grandparent",
+    name: "Retired or grandparent",
+    intro: "Learn what AI is, at your own pace, and what the children around you are using.",
     links: [
       { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
       { label: "How to explain AI to a child", href: "/ai-for-kids/how-to-explain-ai-to-a-10-year-old" },
       { label: "Is ChatGPT safe for children?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
+    ],
+  },
+  {
+    id: "student",
+    name: "Student (Class 11 or older)",
+    intro: "Use AI to study better, not to skip the learning.",
+    links: [
+      { label: "How to use ChatGPT for studying", href: "/ai-for-teens/how-to-use-chatgpt-for-studying" },
+      { label: "Free tool: is this AI use OK?", href: "/tools/homework-zone" },
+      { label: "Jobs that AI is creating", href: "/ai-for-teens/ai-careers-that-will-exist-by-2030" },
     ],
   },
 ];

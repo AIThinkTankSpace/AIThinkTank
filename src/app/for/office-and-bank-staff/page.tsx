@@ -59,7 +59,7 @@ export default function OfficePathPage() {
           <h2>What comes next</h2>
           <ul className="pt-next">
             <li><b>Level 1: I asked it something.</b> Emails, long notices and one Excel formula. Free. Coming next.</li>
-            <li><b>Level 2: I know when it is wrong.</b> How to check what AI tells you. This will be a paid level. You will see the price before you start.</li>
+            <li><b>Level 2: I know when it is wrong.</b> How to check what AI tells you. This will be a paid level: ₹99, paid once. It is not open yet.</li>
           </ul>
         </section>
       </div>

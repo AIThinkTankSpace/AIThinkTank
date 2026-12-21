@@ -72,6 +72,16 @@ export const roles: Role[] = [
     ],
   },
   {
+    id: "skilled-worker",
+    name: "Skilled worker",
+    intro: "Electrician, tailor, driver, beautician or cook: small ways AI can help with messages and prices.",
+    links: [
+      { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
+      { label: "AI tools you can use today", href: "/ai-for-corporates/ai-tools-any-manager-can-use-today" },
+      { label: "AI and jobs: what will really change?", href: "/ai-for-corporates/ai-and-jobs-what-will-actually-change" },
+    ],
+  },
+  {
     id: "nurse",
     name: "Nurse or health worker",
     intro: "Understand what patients and families are asking AI, and keep patient details private.",
@@ -89,16 +99,6 @@ export const roles: Role[] = [
       { label: "AI in plain words", href: "/ai-for-corporates/ai-glossary-in-plain-english" },
       { label: "How to explain AI to a child", href: "/ai-for-kids/how-to-explain-ai-to-a-10-year-old" },
       { label: "Is ChatGPT safe for children?", href: "/ai-for-kids/is-chatgpt-safe-for-children" },
-    ],
-  },
-  {
-    id: "student",
-    name: "Student (Class 11 or older)",
-    intro: "Use AI to study better, not to skip the learning.",
-    links: [
-      { label: "How to use ChatGPT for studying", href: "/ai-for-teens/how-to-use-chatgpt-for-studying" },
-      { label: "Free tool: is this AI use OK?", href: "/tools/homework-zone" },
-      { label: "Jobs that AI is creating", href: "/ai-for-teens/ai-careers-that-will-exist-by-2030" },
     ],
   },
 ];

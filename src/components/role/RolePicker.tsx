@@ -1,0 +1,77 @@
+"use client";
+
+import { Fragment, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { roles, type Role } from "@/lib/roles";
+
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
+function track(event: string, params: Record<string, string>) {
+  if (typeof window !== "undefined" && typeof window.gtag === "function") {
+    window.gtag("event", event, params);
+  }
+}
+
+function Guides({ role }: { role: Role }) {
+  const links = role.page ? [{ label: "Your own page: start here", href: role.page }, ...role.links] : role.links;
+  return (
+    <div
+      id="role-guides"
+      className="rk-panel"
+      // Bring the guides into view when they open below the fold
+      ref={(el) => {
+        const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        el?.scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
+      }}
+    >
+      <p>{role.intro}</p>
+      <ul className="sp-list">
+        {links.map((l) => (
+          <li key={l.href}>
+            <Link href={l.href} onClick={() => track("role_link_click", { role: role.id, link: l.href })}>
+              {l.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+// Eight picture cards. Tapping one opens its guides just below that row.
+export default function RolePicker() {
+  const [openId, setOpenId] = useState("");
+
+  return (
+    <div className="rk">
+      {roles.map((r) => {
+        const open = r.id === openId;
+        return (
+          <Fragment key={r.id}>
+            <button
+              type="button"
+              className="rk-card"
+              aria-expanded={open}
+              aria-controls={open ? "role-guides" : undefined}
+              onClick={() => {
+                setOpenId(open ? "" : r.id);
+                if (!open) track("role_select", { role: r.id });
+              }}
+            >
+              <span className="rk-pic">
+                <Image src={`/roles/${r.id}.webp`} alt="" fill sizes="(max-width: 700px) 50vw, 260px" />
+              </span>
+              <span className="rk-name">{r.name}</span>
+            </button>
+            {open && <Guides role={r} />}
+          </Fragment>
+        );
+      })}
+    </div>
+  );
+}

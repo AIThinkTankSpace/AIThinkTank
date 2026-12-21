@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import RoleChooser from "@/components/RoleChooser";
+import RolePicker from "@/components/role/RolePicker";
 import { tipOfTheWeek } from "@/lib/roles";
 import { currentStep } from "@/lib/small-steps";
 
@@ -36,12 +36,10 @@ export default function Home() {
 
       {/* For you */}
       <section className="hm-for">
-        <div className="hm-wrap hm-for-in">
-          <div>
-            <h2>Find your starting point</h2>
-            <p>Tell us who you are. We will show you a few simple guides.</p>
-          </div>
-          <RoleChooser />
+        <div className="hm-wrap">
+          <h2>Which one is most like you?</h2>
+          <p>Tap a picture. We will show you where to start.</p>
+          <RolePicker />
         </div>
       </section>
 

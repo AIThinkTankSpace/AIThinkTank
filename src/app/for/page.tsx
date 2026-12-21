@@ -3,7 +3,7 @@ import RolePicker from "@/components/role/RolePicker";
 
 export const metadata: Metadata = {
   title: "AI Help for You: Homemakers, Teachers, Office Workers and More",
-  description: "Choose who you are and get a few simple guides to start with AI. Free to read, no sign-up.",
+  description: "From homemakers and teachers to doctors, lawyers and musicians: choose who you are and get simple guides to start with AI. Free to read, no sign-up.",
   alternates: { canonical: "https://www.aithinktank.space/for" },
 };
 

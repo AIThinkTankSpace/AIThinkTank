@@ -11,6 +11,7 @@ export interface Role {
   name: string;
   intro: string;
   page?: string; // simple-English role page, when ready
+  pageLabel?: string;
   links: RoleLink[];
 }
 
@@ -58,8 +59,10 @@ export const roles: Role[] = [
   },
   {
     id: "office-worker",
-    name: "Office worker",
+    name: "Office or bank worker",
     intro: "Save time on everyday tasks like emails and notes.",
+    page: "/for/office-and-bank-staff",
+    pageLabel: "Start here: 12 small free steps",
     links: [
       { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
       { label: "AI tools anyone at work can use", href: "/ai-for-corporates/ai-tools-any-manager-can-use-today" },
@@ -70,6 +73,8 @@ export const roles: Role[] = [
     id: "government-employee",
     name: "Government employee",
     intro: "Use AI carefully, and keep private information safe.",
+    page: "/for/office-and-bank-staff",
+    pageLabel: "Start here: 12 small free steps",
     links: [
       { label: "ChatGPT at work: a simple guide", href: "/ai-for-corporates/chatgpt-at-work-practical-guide-for-professionals" },
       { label: "Keeping data private when using AI", href: "/ai-for-corporates/ai-security-and-data-privacy-for-business-leaders" },

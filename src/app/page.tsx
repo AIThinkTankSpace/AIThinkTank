@@ -22,13 +22,6 @@ const firstSteps = [
   },
 ];
 
-const olderGuides = [
-  { label: "Guides for families", href: "/ai-for-kids" },
-  { label: "Guides for students", href: "/ai-for-teens" },
-  { label: "Guides for work", href: "/ai-for-corporates" },
-  { label: "Free tools", href: "/tools" },
-];
-
 export default function Home() {
   return (
     <div className="bg-stone-50 text-stone-800">
@@ -88,20 +81,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Kids */}
+      {/* With your child */}
       <section className="px-4 sm:px-6 pb-14">
         <div className="max-w-5xl mx-auto bg-amber-50 border border-amber-200 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
           <div>
-            <h2 className="text-2xl font-bold text-amber-950 mb-1">For kids: play and learn</h2>
+            <h2 className="text-2xl font-bold text-amber-950 mb-1">With your child</h2>
             <p className="text-base text-amber-900">
-              Spot the AI picture, see how AI learns, and take a quiz. No sign-up.
+              Short games to play side by side. You do not need to know AI first.
             </p>
           </div>
           <Link
-            href="/ai-for-kids/explore"
+            href="/with-your-child"
             className="shrink-0 text-center px-6 py-3 text-base font-semibold text-amber-950 bg-amber-200 rounded-xl hover:bg-amber-300 transition-colors"
           >
-            Go to games
+            Learn together
           </Link>
         </div>
       </section>
@@ -139,17 +132,12 @@ export default function Home() {
       <section className="px-4 sm:px-6 pb-20">
         <div className="max-w-5xl mx-auto border-t border-stone-200 pt-8">
           <p className="text-base text-stone-600 mb-3">Looking for all our guides?</p>
-          <div className="flex flex-wrap gap-3">
-            {olderGuides.map((g) => (
-              <Link
-                key={g.href}
-                href={g.href}
-                className="px-4 py-2 text-base text-stone-700 bg-white border border-stone-200 rounded-xl hover:border-teal-400 hover:text-teal-900 transition-colors"
-              >
-                {g.label}
-              </Link>
-            ))}
-          </div>
+          <Link
+            href="/guides"
+            className="inline-block px-4 py-2 text-base text-stone-700 bg-white border border-stone-200 rounded-xl hover:border-teal-400 hover:text-teal-900 transition-colors"
+          >
+            See all guides
+          </Link>
         </div>
       </section>
     </div>

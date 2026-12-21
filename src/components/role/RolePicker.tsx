@@ -18,7 +18,7 @@ function track(event: string, params: Record<string, string>) {
 }
 
 function Guides({ role }: { role: Role }) {
-  const links = role.page ? [{ label: "Your own page: start here", href: role.page }, ...role.links] : role.links;
+  const links = role.page ? [{ label: role.pageLabel ?? "Your own page: start here", href: role.page }, ...role.links] : role.links;
   return (
     <div
       id="role-guides"

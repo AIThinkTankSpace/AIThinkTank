@@ -92,7 +92,7 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
                 <li key={u.where}>
                   <b>{u.where}</b>
                   <p>{u.text}</p>
-                  <a href={u.href} target="_blank" rel="noopener">Source: {u.source}</a>
+                  <p className="fp-source">Source: {u.source}</p>
                 </li>
               ))}
             </ul>
@@ -124,7 +124,6 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
               </li>
             ))}
           </ul>
-          <p className="fp-soft fp-pdf">PDF files. One A4 page each.</p>
           </>
         )}
 

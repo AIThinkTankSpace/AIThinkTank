@@ -5,7 +5,7 @@ export function GET() {
   return Response.json(
     {
       id: home,
-      name: "AI Steps for office and bank staff",
+      name: "AI Steps for government, office and bank staff",
       short_name: "AI Steps",
       description: "Learn AI, one small step at a time.",
       start_url: `${home}?utm_source=app`,

@@ -36,7 +36,7 @@ const groups = [
 
 export default function WithYourChildPage() {
   return (
-    <div className="sp">
+    <div className="sp wash">
       <div className="sp-wrap">
         <div className="sp-split sp-split-mid">
           <div>

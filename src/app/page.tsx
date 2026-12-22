@@ -1,47 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
 import RolePicker from "@/components/role/RolePicker";
-import { roles, tipOfTheWeek } from "@/lib/roles";
-import { currentStep } from "@/lib/small-steps";
+import { tipOfTheWeek } from "@/lib/roles";
 
 export default function Home() {
   return (
     <div className="sp hm">
-      {/* This week's step */}
-      <section className="hm-wrap hm-hero">
-        <div>
-          <h1>
-            AI feels big.
-            <br />
-            Let&apos;s take small steps.
-          </h1>
-          <p className="sp-lede">
-            Understand one thing about AI each week, in plain words. Then show it to your family.
-          </p>
-          <Link href={`/small-steps/${currentStep.id}`} className="sp-btn hm-start">
-            Start this week&apos;s step
-          </Link>
-          <p className="hm-fine">3 minutes. Free to read. No sign-up.</p>
-        </div>
-        <Link href={`/small-steps/${currentStep.id}`} className="hm-card">
-          <span className="sp-pic">
-            <Image src={currentStep.cover} alt="A family laughing together at the table while the mother reads from her phone" fill sizes="(max-width: 860px) 100vw, 560px" priority />
-          </span>
-          <span className="hm-card-text">
-            <span className="sp-time">This week</span>
-            <strong>{currentStep.title}</strong>
-          </span>
-        </Link>
-      </section>
-
-      {/* For you */}
-      <section className="hm-for">
-        <div className="hm-wrap">
-          <h2>Which one is most like you?</h2>
-          <p>Tap a picture. We will show you where to start.</p>
-          <RolePicker first={8} />
-          <Link className="sp-btn hm-more" href="/for">See all {roles.length} people</Link>
-        </div>
+      {/* Who are you? The cards come first. */}
+      <section className="sp-wrap hm-top">
+        <h1>
+          Not sure about AI?
+          <br />
+          Start with the work you already do.
+        </h1>
+        <p className="sp-lede">Tap the picture that is most like you. Small steps, plain words. Free, no sign-up.</p>
+        <RolePicker />
       </section>
 
       {/* With your child + tip */}

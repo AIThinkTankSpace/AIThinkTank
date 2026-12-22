@@ -1,5 +1,3 @@
-import { currentStep } from "./small-steps";
-
 export interface NavItem {
   label: string;
   href: string;
@@ -8,7 +6,6 @@ export interface NavItem {
 }
 
 export const mainNav: NavItem[] = [
-  { label: "This week's step", href: `/small-steps/${currentStep.id}`, match: ["/small-steps"] },
   { label: "For you", href: "/for", match: ["/for"] },
   { label: "With your child", href: "/with-your-child", match: ["/with-your-child", "/ai-for-kids"] },
 ];

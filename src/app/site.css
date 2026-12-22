@@ -121,10 +121,6 @@ button:not(:disabled), summary, label:has(input) { cursor: pointer; }
 .hm-band h1 { font-size: clamp(36px, 5.2vw, 66px); margin-bottom: 24px; }
 .hm-band-text > p { font-size: 21px; line-height: 1.6; color: var(--ink-soft); max-width: 32em; }
 .hm-band-text > p + p { margin-top: 12px; color: var(--ink); }
-/* Stepping stones: small steps, getting easier */
-.hm-stones { position: absolute; right: 0; top: 50%; width: min(400px, 36vw); transform: translateY(-50%); }
-.hm-stones ellipse { fill: #fff; opacity: .75; filter: drop-shadow(0 6px 10px rgba(30, 42, 68, .08)); }
-.hm-stones ellipse:last-child { fill: var(--marigold); opacity: .55; }
 .hm-assure { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 .hm-assure li { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; padding: 10px 18px 10px 12px; font-size: 17px; font-weight: 600; box-shadow: 0 2px 0 rgba(30, 42, 68, .06); }
 .hm-assure li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 15px no-repeat; }
@@ -134,7 +130,6 @@ button:not(:disabled), summary, label:has(input) { cursor: pointer; }
 @media (max-width: 860px) {
   .hm-band { padding: 36px 0 40px; border-radius: 0 0 36px 36px; }
   .hm-band h1 { margin-bottom: 16px; }
-  .hm-stones { display: none; }
   .hm-band-text > p { font-size: 19px; }
   .hm-assure { margin-top: 22px; }
   .hm-assure li { font-size: 16px; padding: 8px 16px 8px 10px; }

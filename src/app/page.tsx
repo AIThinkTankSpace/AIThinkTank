@@ -26,13 +26,6 @@ export default function Home() {
               <li>Go at your own pace</li>
             </ul>
           </div>
-          <svg className="hm-stones" viewBox="0 0 420 420" aria-hidden="true" focusable="false">
-            <ellipse cx="70" cy="360" rx="34" ry="15" />
-            <ellipse cx="150" cy="300" rx="38" ry="17" />
-            <ellipse cx="226" cy="236" rx="42" ry="19" />
-            <ellipse cx="292" cy="166" rx="46" ry="21" />
-            <ellipse cx="350" cy="88" rx="50" ry="23" />
-          </svg>
         </div>
       </section>
 

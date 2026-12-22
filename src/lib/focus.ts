@@ -40,19 +40,19 @@ export const focus: Record<string, Focus> = {
     ],
     rule: "Some offices do not allow it. In 2025, India's finance ministry told its staff not to use apps like ChatGPT on office devices. Ask what your office rule is first.",
     printsTitle: "Print these and keep them in sight",
-    printsText: "Free A4 pages. They remind you to keep going, and they show your colleagues you are learning.",
+    printsText: "Free pages to print on A4. They remind you to keep going, and they show your colleagues you are learning.",
     prints: [
       {
         title: "A card for your desk",
         text: "Write your name on it, fold it and stand it on your desk. Colleagues will ask you about it.",
         image: "/printables/desk-card-preview.webp",
         files: [
-          { label: "Download, with a man", file: "desk-card-office-1.pdf" },
-          { label: "Download, with a woman", file: "desk-card-office-2.pdf" },
+          { label: "Man", file: "desk-card-office-1.pdf" },
+          { label: "Woman", file: "desk-card-office-2.pdf" },
         ],
       },
       {
-        title: "A page for next to your computer",
+        title: "A page for your computer",
         text: "Five easy things to ask AI at work, ready when you need an idea.",
         image: "/printables/five-things-office-preview.webp",
         files: [{ label: "Download", file: "five-things-office.pdf" }],

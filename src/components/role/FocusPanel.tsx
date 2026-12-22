@@ -124,7 +124,6 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
               </li>
             ))}
           </ul>
-          <p className="fp-soft fp-pdf">PDF files. One A4 page each.</p>
           </>
         )}
 

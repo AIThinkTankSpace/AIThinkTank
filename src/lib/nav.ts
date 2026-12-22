@@ -6,8 +6,7 @@ export interface NavItem {
 }
 
 export const mainNav: NavItem[] = [
-  { label: "For you", href: "/for", match: ["/for"] },
-  { label: "With your child", href: "/with-your-child", match: ["/with-your-child", "/ai-for-kids"] },
+  { label: "For parents", href: "/with-your-child", match: ["/with-your-child", "/ai-for-kids"] },
 ];
 
 export const moreNav: NavItem[] = [

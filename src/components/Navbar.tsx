@@ -15,7 +15,6 @@ function trackMenu(item: string) {
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const step = mainNav[0];
 
   const linkProps = (item: NavItem) => ({
     href: item.href,
@@ -45,9 +44,6 @@ export default function Navbar() {
         </div>
 
         <div className="sn-small">
-          <Link {...linkProps(step)} className="sn-step">
-            {step.label}
-          </Link>
           <button type="button" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>
             {open ? "Close" : "Menu"}
           </button>

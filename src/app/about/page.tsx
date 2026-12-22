@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { mainNav } from "@/lib/nav";
 
 export const metadata: Metadata = {
   title: "About Us: AI, Explained Kindly",
@@ -42,8 +41,8 @@ export default function AboutPage() {
 
         <p>The paintings on our pages were made with the help of AI.</p>
 
-        <Link className="sp-btn" href={mainNav[0].href}>
-          Try this week&apos;s step
+        <Link className="sp-btn" href="/">
+          Find where to start
         </Link>
       </div>
     </div>

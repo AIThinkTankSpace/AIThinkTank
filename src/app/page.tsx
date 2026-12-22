@@ -20,11 +20,6 @@ export default function Home() {
               We will go slowly, together: one small step, a few minutes, in plain words. Start with the work you
               already do.
             </p>
-            <ul className="hm-assure">
-              <li>You are not late</li>
-              <li>You cannot break it</li>
-              <li>Go at your own pace</li>
-            </ul>
           </div>
         </div>
       </section>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { levelOneSteps, levelZeroSteps, officePath } from "@/lib/paths/office";
-import { officeLevelTwo, paymentsOpen } from "@/lib/products";
 import PathStepFlow from "@/components/path/PathStepFlow";
 import "@/app/small-steps/[step]/small-step.css";
 import "../path.css";
@@ -22,7 +21,7 @@ const levels = [
     name: "Level 1",
     steps: levelOneSteps,
     end: {
-      note: `You finished Level 1. Level 2 teaches you to spot when AI is wrong. ${officeLevelTwo.price}, paid once.${paymentsOpen ? "" : " It opens soon."} Everything you have used so far stays free.`,
+      note: `You finished Level 1. Level 2, on spotting when AI is wrong, is coming soon.`,
       main: { href: `${home}#print`, label: "Print a card for your desk" },
       other: { href: home, label: "See all the steps" },
     },

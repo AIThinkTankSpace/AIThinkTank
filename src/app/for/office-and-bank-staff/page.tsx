@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { levelOne, levelZero, officePath, outline } from "@/lib/paths/office";
-import { officeLevelTwo, paymentsOpen } from "@/lib/products";
 import InstallApp from "@/components/path/InstallApp";
 import { CardLink, StartButton, StepList } from "@/components/path/PathOverview";
 import "./path.css";
@@ -63,7 +62,7 @@ export default function OfficePathPage() {
       <div className="pt-level pt-dark">
         <div className="hm-wrap">
           <h2>Level 2: I know when it is wrong</h2>
-          <p className="sp-lede">12 steps to catch invented rules, missing words and promises nobody made. {officeLevelTwo.price}, paid once.{paymentsOpen ? "" : " Opens soon."}</p>
+          <p className="sp-lede">12 steps to catch invented rules, missing words and promises nobody made. Coming soon.</p>
         </div>
       </div>
 

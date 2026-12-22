@@ -4,7 +4,6 @@ import { useRef, useState } from "react";
 import Image from "next/image";
 import type { Focus } from "@/lib/focus";
 import { officePath, officeFree } from "@/lib/paths/office";
-import { officeLevelTwo, paymentsOpen } from "@/lib/products";
 import { StartButton } from "@/components/path/PathOverview";
 
 const TABS = [
@@ -136,7 +135,7 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
             <ol className="fp-levels">
               <li><b>Level 0</b> I know what AI is <span>Free</span></li>
               <li><b>Level 1</b> I asked it something <span>Free</span></li>
-              <li><b>Level 2</b> I know when it is wrong <span>{officeLevelTwo.price}, paid once.{paymentsOpen ? "" : " Opens soon."}</span></li>
+              <li><b>Level 2</b> I know when it is wrong <span>Coming soon</span></li>
             </ol>
             <div className="fp-go">
               <StartButton levels={officeFree} home={officePath.href} />
@@ -150,11 +149,14 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
             className="sp-btn fp-next"
             onClick={() => {
               open(next.id);
-              refs.current[next.id]?.focus();
+              const tab = refs.current[next.id];
+              tab?.focus({ preventScroll: true });
+              // Show the new tab from its top, so people can see it changed
+              const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+              tab?.parentElement?.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
             }}
           >
             Next: {next.label}
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </button>
         )}
       </div>

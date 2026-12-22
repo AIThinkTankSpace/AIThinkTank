@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { levelOne, levelZero, officePath, outline } from "@/lib/paths/office";
 import { officeLevelTwo, paymentsOpen } from "@/lib/products";
 import InstallApp from "@/components/path/InstallApp";
@@ -65,7 +64,6 @@ export default function OfficePathPage() {
         <div className="hm-wrap">
           <h2>Level 2: I know when it is wrong</h2>
           <p className="sp-lede">12 steps to catch invented rules, missing words and promises nobody made. {officeLevelTwo.price}, paid once.{paymentsOpen ? "" : " Opens soon."}</p>
-          <Link className="sp-btn" href={officeLevelTwo.href}>See what is inside</Link>
         </div>
       </div>
 

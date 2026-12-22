@@ -7,28 +7,36 @@ export default function Home() {
   return (
     <div className="sp hm">
       {/* Who are you? The cards come first. */}
-      <section className="sp-wrap hm-top">
-        <h1>
-          AI is moving fast.
-          <br />
-          You don&apos;t have to.
-        </h1>
-        <div className="hm-calm">
-          <div>
-            <p>
-              If AI makes you feel left behind, or a little afraid, you are not alone. Most people feel this way.
-            </p>
-            <p>
+      <section className="hm-band">
+        <div className="hm-wrap hm-band-in">
+          <div className="hm-band-text">
+            <h1>
+              AI is moving fast.
+              <br />
+              You don&apos;t have to.
+            </h1>
+            <p>If AI makes you feel left behind, or a little afraid, you are not alone. Most people feel this way.</p>
+            <p className="hm-band-promise">
               We will go slowly, together: one small step, a few minutes, in plain words. Start with the work you
               already do.
             </p>
+            <ul className="hm-assure">
+              <li>You are not late</li>
+              <li>You cannot break it</li>
+              <li>Go at your own pace</li>
+            </ul>
           </div>
-          <ul className="hm-assure">
-            <li>You are not late</li>
-            <li>You cannot break it</li>
-            <li>Go at your own pace</li>
-          </ul>
+          <svg className="hm-stones" viewBox="0 0 420 420" aria-hidden="true" focusable="false">
+            <ellipse cx="70" cy="360" rx="34" ry="15" />
+            <ellipse cx="150" cy="300" rx="38" ry="17" />
+            <ellipse cx="226" cy="236" rx="42" ry="19" />
+            <ellipse cx="292" cy="166" rx="46" ry="21" />
+            <ellipse cx="350" cy="88" rx="50" ry="23" />
+          </svg>
         </div>
+      </section>
+
+      <section className="sp-wrap hm-top">
         <p className="hm-pick">Tap the picture that is most like you.</p>
         <p className="hm-fine hm-pick-fine">The first steps are free. No sign-up.</p>
         <RolePicker />

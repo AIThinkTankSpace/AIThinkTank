@@ -4,7 +4,9 @@
 .pt-pair > div + div { margin-top: 40px; }
 .pt-pair > div:first-child { margin-bottom: 40px; }
 .pt-pair img { object-fit: cover; }
-.pt-level { background: #fff; padding: 64px 0; }
+/* Each level sits on a soft white sheet, so the painted wash shows around it */
+.pt-level { padding: 16px 24px; }
+.pt-level > .hm-wrap { max-width: 1120px; background: rgba(255, 255, 255, .78); border-radius: 32px; padding: 48px; box-shadow: 0 10px 30px -22px rgba(30, 42, 68, .35); }
 .pt-weeks { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; }
 .pt-weeks h3 { font-family: var(--font-rp-serif), Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; margin-bottom: 8px; }
 .pt-weeks li + li { border-top: 1px solid var(--sky-deep); }
@@ -21,7 +23,8 @@
   .pt-pair > div { aspect-ratio: 1; }
   .pt-pair > div + div { margin-top: 0; }
   .pt-pair > div:first-child { margin-bottom: 0; }
-  .pt-level { padding: 48px 0; }
+  .pt-level { padding: 10px 12px; }
+  .pt-level > .hm-wrap { padding: 32px 20px; border-radius: 24px; }
   .pt-weeks, .pt-card { grid-template-columns: 1fr; gap: 32px; }
   .pt-card { padding: 22px; gap: 22px; }
   .pt-end { padding-top: 48px; gap: 48px; }
@@ -66,9 +69,10 @@
 .ss-screen > .pt-endnote { margin-bottom: 16px; }
 
 /* Levels, printables and the paid level */
-.pt-alt { background: var(--sky); }
+.pt-alt { background: none; }
 .pt-top { min-height: 60vh; }
-.pt-dark { background: var(--ink); color: #fff; }
+.pt-dark { background: none; color: #fff; }
+.pt-dark > .hm-wrap { background: var(--ink); }
 .pt-dark .sp-lede { color: #D3DFE9; }
 .pt-dark .sp-btn { background: var(--marigold); color: var(--ink); margin-top: 24px; }
 .pt-posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 24px; }

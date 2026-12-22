@@ -9,11 +9,28 @@ export default function Home() {
       {/* Who are you? The cards come first. */}
       <section className="sp-wrap hm-top">
         <h1>
-          Not sure about AI?
+          AI is moving fast.
           <br />
-          Start with the work you already do.
+          You don&apos;t have to.
         </h1>
-        <p className="sp-lede">Tap the picture that is most like you. Small steps, plain words. Free, no sign-up.</p>
+        <div className="hm-calm">
+          <div>
+            <p>
+              If AI makes you feel left behind, or a little afraid, you are not alone. Most people feel this way.
+            </p>
+            <p>
+              We will go slowly, together: one small step, a few minutes, in plain words. Start with the work you
+              already do.
+            </p>
+          </div>
+          <ul className="hm-assure">
+            <li>You are not late</li>
+            <li>You cannot break it</li>
+            <li>Go at your own pace</li>
+          </ul>
+        </div>
+        <p className="hm-pick">Tap the picture that is most like you.</p>
+        <p className="hm-fine hm-pick-fine">The first steps are free. No sign-up.</p>
         <RolePicker />
       </section>
 

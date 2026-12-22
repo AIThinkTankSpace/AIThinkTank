@@ -102,20 +102,38 @@ button:not(:disabled), summary, label:has(input) { cursor: pointer; }
 .hm .sp-time { display: block; color: var(--leaf); font-size: 28px; }
 .hm-card strong { display: block; font-family: var(--font-rp-serif), Georgia, serif; font-weight: 400; font-size: 27px; line-height: 1.2; }
 .hm-card:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.hm-top { padding-top: 56px; padding-bottom: 24px; }
-.hm-top h1 { font-size: clamp(36px, 5.4vw, 68px); text-wrap: balance; }
-.hm-calm { display: grid; grid-template-columns: 1.6fr 1fr; gap: 48px; align-items: center; margin: 28px 0 44px; }
-.hm-calm p { font-size: 21px; line-height: 1.6; color: var(--ink-soft); max-width: 36em; }
-.hm-calm p + p { margin-top: 12px; color: var(--ink); }
-.hm-assure { display: grid; gap: 12px; }
-.hm-assure li { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 13px 18px; font-size: 19px; font-weight: 600; }
+.hm-band {
+  position: relative; overflow: hidden; padding: 72px 0 80px;
+  background:
+    radial-gradient(600px 360px at 4% -10%, rgba(242, 177, 52, .28), transparent 70%),
+    radial-gradient(700px 480px at 104% 20%, rgba(173, 199, 222, .55), transparent 70%),
+    radial-gradient(520px 300px at 70% 115%, rgba(47, 125, 91, .12), transparent 70%),
+    linear-gradient(180deg, #FDF5E4 0%, #F7F1E6 100%);
+  border-radius: 0 0 56px 56px;
+}
+/* A faint paper grain over the washes */
+.hm-band::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .25 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hm-band-in { position: relative; }
+.hm-band-text { position: relative; z-index: 1; max-width: 680px; }
+.hm-band h1 { font-size: clamp(36px, 5.2vw, 66px); margin-bottom: 24px; }
+.hm-band-text > p { font-size: 21px; line-height: 1.6; color: var(--ink-soft); max-width: 32em; }
+.hm-band-text > p + p { margin-top: 12px; color: var(--ink); }
+.hm-assure { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.hm-assure li { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; padding: 10px 18px 10px 12px; font-size: 17px; font-weight: 600; box-shadow: 0 2px 0 rgba(30, 42, 68, .06); }
 .hm-assure li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 15px no-repeat; }
+.hm-top { padding-top: 48px; padding-bottom: 24px; }
 .hm-pick { font-family: var(--font-rp-serif), Georgia, serif; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.25; }
 .hm-top .hm-pick-fine { margin: 6px 0 24px; text-align: left; }
 @media (max-width: 860px) {
-  .hm-calm { grid-template-columns: 1fr; gap: 22px; margin: 20px 0 32px; }
-  .hm-calm p { font-size: 19px; }
-  .hm-assure li { font-size: 17px; padding: 11px 16px; }
+  .hm-band { padding: 36px 0 40px; border-radius: 0 0 36px 36px; }
+  .hm-band h1 { margin-bottom: 16px; }
+  .hm-band-text > p { font-size: 19px; }
+  .hm-assure { margin-top: 22px; }
+  .hm-assure li { font-size: 16px; padding: 8px 16px 8px 10px; }
+  .hm-top { padding-top: 28px; }
 }
 .hm-for { background: var(--ink); color: #fff; padding: 64px 0; }
 .hm-for :focus-visible { outline-color: var(--marigold); }

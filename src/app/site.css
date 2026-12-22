@@ -155,7 +155,7 @@
 .fp-words { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; }
 .fp-words dt { font-family: var(--font-rp-serif), Georgia, serif; font-size: 25px; line-height: 1.2; }
 .fp-uses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 14px; }
-.fp-uses a { display: inline-block; padding: 8px 0; font-size: 16px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+.fp-source { margin-top: 8px; font-size: 16px; color: var(--ink-soft); }
 .fp-rule { background: var(--marigold-soft); border-radius: 16px; padding: 16px 20px; margin-top: 18px; }
 .fp-prints { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
 .fp-shot { position: relative; height: 210px; background: var(--sky); border-radius: 16px; margin-bottom: 14px; }

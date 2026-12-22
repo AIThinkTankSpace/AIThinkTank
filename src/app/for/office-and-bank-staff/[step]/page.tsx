@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ step: str
   if (!f) return {};
   const s = f.level.steps[f.n];
   return {
-    title: `${s.title.replace(/\?$/, "")}: AI for Office and Bank Staff`,
+    title: `${s.title.replace(/\?$/, "")}: AI for Government, Office and Bank Staff`,
     description: `${s.question} A free step of about 3 minutes, in plain words.`,
     alternates: { canonical: `https://www.aithinktank.space${home}/${s.id}` },
     // Short interactive steps. The path page is the one to find in search.

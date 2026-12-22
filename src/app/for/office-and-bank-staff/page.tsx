@@ -6,7 +6,7 @@ import { CardLink, StartButton, StepList } from "@/components/path/PathOverview"
 import "./path.css";
 
 const url = `https://www.aithinktank.space${officePath.href}`;
-const title = "AI for Office and Bank Staff: Free Small Steps";
+const title = "AI for Government, Office and Bank Staff: Free Small Steps";
 const description =
   "Learn what AI is in plain words. Small steps of about 3 minutes each for office, bank and government staff. Free, no sign-up.";
 
@@ -30,7 +30,7 @@ export default function OfficePathPage() {
     <div className="sp hm">
       <div className="hm-wrap hm-hero">
         <div>
-          <h1>AI for office and bank staff</h1>
+          <h1>AI for government, office and bank staff</h1>
           <p className="sp-lede">
             Next time a colleague talks about AI, you will know what to say. Small steps, about 3 minutes each.
           </p>

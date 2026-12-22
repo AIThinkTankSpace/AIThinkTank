@@ -17,8 +17,7 @@ export default function Home() {
             </h1>
             <p>If AI makes you feel left behind, or a little afraid, you are not alone. Most people feel this way.</p>
             <p className="hm-band-promise">
-              We will go slowly, together: one small step, a few minutes, in plain words. Start with the work you
-              already do.
+              We will go slowly, together: one small step, a few minutes, in plain words. Start where you are.
             </p>
           </div>
         </div>

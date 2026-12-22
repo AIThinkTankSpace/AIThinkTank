@@ -132,7 +132,6 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
             <div>
               <h3>Small steps, about 3 minutes each</h3>
               <p>In each step, a colleague asks you something about AI. You learn what to say.</p>
-              <StartButton levels={officeFree} home={officePath.href} />
               <p className="fp-soft">Free. No sign-up. You can keep it on your phone like an app.</p>
             </div>
             <ol className="fp-levels">
@@ -140,6 +139,9 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
               <li><b>Level 1</b> I asked it something <span>Free</span></li>
               <li><b>Level 2</b> I know when it is wrong <span>{officeLevelTwo.price}, paid once.{paymentsOpen ? "" : " Opens soon."} <Link href={officeLevelTwo.href}>See what is inside</Link></span></li>
             </ol>
+            <div className="fp-go">
+              <StartButton levels={officeFree} home={officePath.href} />
+            </div>
           </div>
         )}
 

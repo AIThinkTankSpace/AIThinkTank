@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getArticlesByCategory, type Category } from "@/lib/articles";
 import { getInteractivesByCategory } from "@/lib/interactive-config";
-import { mainNav } from "@/lib/nav";
 
 export const metadata: Metadata = {
   title: "All Guides and Activities",
@@ -27,7 +26,7 @@ export default function GuidesPage() {
       <div className="sp-wrap sp-narrow">
         <h1>All guides</h1>
         <p className="sp-lede">
-          You do not need to read all of these. If you are new, <Link href={mainNav[0].href}>start with this week&apos;s step</Link>.
+          You do not need to read all of these. If you are new, <Link href="/">start on the home page</Link>.
           Or open the part you need.
         </p>
         <div className="sp-folds">

@@ -151,6 +151,10 @@
 .fp-body { background: #fff; border: 3px solid var(--ink); border-radius: 22px; padding: 34px 38px; min-height: 300px; }
 .fp-next { background: var(--marigold); color: var(--ink); display: flex; align-items: center; gap: 10px; width: fit-content; margin: 28px 0 0 auto; }
 .fp-next:hover { background: #E8A520; }
+.fp-tabs { scroll-margin-top: 84px; }
+/* A raised edge, so they look like buttons to press */
+.fp-next, .fp-go .sp-btn { box-shadow: 0 4px 0 #C98A12; transition: transform .08s, box-shadow .08s; }
+.fp-next:active, .fp-go .sp-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #C98A12; }
 .fp-body h3 { font-family: var(--font-rp-serif), Georgia, serif; font-size: 25px; line-height: 1.2; margin-bottom: 8px; }
 .fp-soft { color: var(--ink-soft); }
 .fp-words { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 48px; }
@@ -172,7 +176,6 @@
 .fp-start { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px 48px; align-items: center; }
 .fp-start .fp-soft { margin-top: 10px; }
 .fp-go { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
-.fp-go .sp-btn::after { content: "→"; margin-left: 10px; }
 .fp-levels li { padding: 13px 0; }
 .fp-levels li + li { border-top: 1px solid var(--sky-deep); }
 .fp-levels b { margin-right: 6px; }

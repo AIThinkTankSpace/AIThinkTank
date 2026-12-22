@@ -135,6 +135,7 @@ button:not(:disabled), summary, label:has(input) { cursor: pointer; }
 .rk-card[aria-expanded="true"] { background: var(--marigold); box-shadow: 0 0 0 5px var(--marigold); }
 .rk-panel { grid-column: 1 / -1; background: #fff; color: var(--ink); border-radius: 20px; padding: 24px 28px 14px; scroll-margin: 96px 0 72px; }
 .rk-panel > p { font-size: 21px; margin-bottom: 6px; }
+.rk-panel > p.rk-soon { font-size: 18px; color: var(--ink-soft); max-width: 44em; }
 .rk-panel :focus-visible { outline-color: var(--ink); }
 @media (max-width: 860px) { .rk { grid-template-columns: repeat(2, 1fr); gap: 14px; } .rk-name { padding: 11px 12px 13px; font-size: 18px; } .rk-panel { padding: 20px 20px 10px; } }
 .rk-all { grid-template-columns: repeat(5, 1fr); }

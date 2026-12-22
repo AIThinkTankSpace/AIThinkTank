@@ -19,8 +19,14 @@ function track(event: string, params: Record<string, string>) {
   }
 }
 
+// Free steps for office staff. They also work for anyone who uses a phone or computer at work.
+const officeSteps = "/for/office-and-bank-staff";
+
 function Guides({ role }: { role: Role }) {
-  const links = role.page ? [{ label: role.pageLabel ?? "Your own page: start here", href: role.page }, ...role.links] : role.links;
+  const own = role.id === "office-worker";
+  const links = role.page
+    ? [{ label: role.pageLabel ?? "Your own page: start here", href: role.page }]
+    : [{ label: own ? "Start your free steps" : "Try the free steps for office staff", href: officeSteps }];
   return (
     <div
       id="role-guides"
@@ -36,6 +42,7 @@ function Guides({ role }: { role: Role }) {
       ) : (
         <>
           <p>{role.intro}</p>
+          {!role.page && !own && <p className="rk-soon">Steps made just for you are coming soon. Until then, the steps for office staff are free, and most of them work for anyone.</p>}
           <ul className="sp-list">
             {links.map((l) => (
               <li key={l.href}>

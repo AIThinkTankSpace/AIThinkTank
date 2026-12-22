@@ -25,9 +25,9 @@ export function StepList({ weeks, home }: { weeks: PathOutline[]; home: string }
   const steps = weeks.flatMap((w) => w.steps);
   return (
     <div className="pt-weeks">
-      {weeks.map((w, n) => (
+      {weeks.map((w) => (
         <section key={w.title}>
-          <h3><span className="sp-time">Week {n + 1}</span> {w.title}</h3>
+          <h3>{w.title}</h3>
           <ol>
             {w.steps.map((s) => {
               const ok = done.includes(s.id);

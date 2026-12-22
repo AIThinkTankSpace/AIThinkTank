@@ -134,8 +134,8 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
             </div>
             <ol className="fp-levels">
               <li><b>Level 0</b> I know what AI is <span>Free</span></li>
-              <li><b>Level 1</b> I asked it something <span>Free</span></li>
-              <li><b>Level 2</b> I know when it is wrong <span>Coming soon</span></li>
+              <li><b>Level 1</b> I can ask it for something useful <span>Free</span></li>
+              <li><b>Level 2</b> I can write an office letter with AI, and catch its mistakes <span>Coming soon</span></li>
             </ol>
             <div className="fp-go">
               <StartButton levels={officeFree} home={officePath.href} />

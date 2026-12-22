@@ -128,7 +128,7 @@ export const rolePages: Record<string, RolePageContent> = {
     },
     end: {
       title: "You did your first step.",
-      text: "Next week there is a new small step here. Bookmark this page, or come back from The Practice Ground.",
+      text: "Next week there is a new small step here. Bookmark this page so you can find it again.",
     },
   },
 };

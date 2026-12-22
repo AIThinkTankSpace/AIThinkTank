@@ -46,14 +46,14 @@ export default function OfficePathPage() {
       <div className="pt-level">
         <div className="hm-wrap">
           <h2>Level <span className="pt-zero">0</span>: I know what AI is</h2>
-          <p className="sp-lede">Free. Three steps a week is plenty. You can also start with the one you like.</p>
+          <p className="sp-lede">Free. Go at your own pace. You can also start with the one you like.</p>
           <StepList weeks={zero} home={officePath.href} />
         </div>
       </div>
 
       <div className="pt-level pt-alt">
         <div className="hm-wrap">
-          <h2>Level 1: I asked it something</h2>
+          <h2>Level 1: I can ask it for something useful</h2>
           <p className="sp-lede">Free. Emails, long notices and one Excel formula. Use your own phone and made-up examples, never real office papers.</p>
           <StepList weeks={one} home={officePath.href} />
         </div>
@@ -61,8 +61,8 @@ export default function OfficePathPage() {
 
       <div className="pt-level pt-dark">
         <div className="hm-wrap">
-          <h2>Level 2: I know when it is wrong</h2>
-          <p className="sp-lede">12 steps to catch invented rules, missing words and promises nobody made. Coming soon.</p>
+          <h2>Level 2: I can write an office letter with AI, and catch its mistakes</h2>
+          <p className="sp-lede">Write letters with AI, and catch invented rules, missing words and promises nobody made before you sign. Coming soon.</p>
         </div>
       </div>
 

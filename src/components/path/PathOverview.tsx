@@ -17,7 +17,7 @@ export function StartButton({ levels, home }: { levels: PathOutline[][]; home: s
       </Link>
     );
   }
-  return <Link className="sp-btn hm-start" href={`${home}/level-2`}>See Level 2</Link>;
+  return <p className="hm-fine">You have finished all the free steps. Well done.</p>;
 }
 
 export function StepList({ weeks, home }: { weeks: PathOutline[]; home: string }) {

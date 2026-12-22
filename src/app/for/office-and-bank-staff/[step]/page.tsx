@@ -23,8 +23,8 @@ const levels = [
     steps: levelOneSteps,
     end: {
       note: `You finished Level 1. Level 2 teaches you to spot when AI is wrong. ${officeLevelTwo.price}, paid once.${paymentsOpen ? "" : " It opens soon."} Everything you have used so far stays free.`,
-      main: { href: officeLevelTwo.href, label: "See Level 2" },
-      other: { href: `${home}#print`, label: "Not now. Get my free page to print" },
+      main: { href: `${home}#print`, label: "Print a card for your desk" },
+      other: { href: home, label: "See all the steps" },
     },
   },
 ];

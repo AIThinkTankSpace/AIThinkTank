@@ -101,6 +101,9 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
         )}
 
         {tab === "prints" && (
+          <>
+          <h3>{focus.printsTitle}</h3>
+          <p className="fp-lede">{focus.printsText}</p>
           <ul className="fp-prints">
             {focus.prints.map((p) => (
               <li key={p.title}>
@@ -111,7 +114,9 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
                 <p>{p.text}</p>
                 <div className="fp-files">
                   {p.files.map((f) => (
-                    <a key={f.file} href={`/printables/${f.file}`} target="_blank" rel="noopener" onClick={() => track("printable_open", { role, file: f.file })}>
+                    <a key={f.file} href={`/printables/${f.file}`} download onClick={() => track("printable_open", { role, file: f.file })}>
+                      {/* An arrow into a tray */}
+                      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 17v3h16v-3" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                       {f.label}
                     </a>
                   ))}
@@ -119,6 +124,8 @@ export default function FocusPanel({ role, focus }: { role: string; focus: Focus
               </li>
             ))}
           </ul>
+          <p className="fp-soft fp-pdf">PDF files. One A4 page each.</p>
+          </>
         )}
 
         {tab === "start" && (

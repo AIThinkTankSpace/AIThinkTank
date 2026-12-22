@@ -161,7 +161,9 @@
 .fp-shot { position: relative; height: 210px; background: var(--sky); border-radius: 16px; margin-bottom: 14px; }
 .fp-shot img { object-fit: contain; padding: 14px; }
 .fp-files { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-.fp-files a { border: 2px solid var(--ink); border-radius: 12px; padding: 9px 16px; font-weight: 700; }
+.fp-files a { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--ink); border-radius: 12px; padding: 9px 16px; font-weight: 700; }
+.fp-lede { max-width: 40em; margin: 6px 0 26px; }
+.fp-pdf { margin-top: 26px; }
 .fp-files a:hover { background: var(--marigold-soft); }
 .fp-start { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
 .fp-start .sp-btn { margin: 18px 0 10px; }

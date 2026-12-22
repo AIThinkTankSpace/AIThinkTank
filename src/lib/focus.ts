@@ -4,6 +4,8 @@ export interface Focus {
   usesTitle: string;
   uses: { where: string; text: string; source: string; href: string }[];
   rule: string;
+  printsTitle: string;
+  printsText: string;
   prints: { title: string; text: string; image: string; files: { label: string; file: string }[] }[];
 }
 
@@ -37,33 +39,35 @@ export const focus: Record<string, Focus> = {
       },
     ],
     rule: "Some offices do not allow it. In 2025, India's finance ministry told its staff not to use apps like ChatGPT on office devices. Ask what your office rule is first.",
+    printsTitle: "Print these and keep them in sight",
+    printsText: "Free A4 pages. They remind you to keep going, and they show your colleagues you are learning.",
     prints: [
       {
-        title: "For your desk",
-        text: "Write your name and fold. Visitors see that you are learning AI.",
+        title: "A card for your desk",
+        text: "Write your name on it, fold it and stand it on your desk. Colleagues will ask you about it.",
         image: "/printables/desk-card-preview.webp",
         files: [
-          { label: "With a man", file: "desk-card-office-1.pdf" },
-          { label: "With a woman", file: "desk-card-office-2.pdf" },
+          { label: "Download, with a man", file: "desk-card-office-1.pdf" },
+          { label: "Download, with a woman", file: "desk-card-office-2.pdf" },
         ],
       },
       {
-        title: "For the noticeboard",
-        text: "What never to paste into AI. Useful for the whole office.",
-        image: "/printables/noticeboard-office-preview.webp",
-        files: [{ label: "Open the poster", file: "noticeboard-office.pdf" }],
-      },
-      {
-        title: "5 things to ask AI",
-        text: "Easy questions to try at work. Keep it near your desk.",
+        title: "A page for next to your computer",
+        text: "Five easy things to ask AI at work, ready when you need an idea.",
         image: "/printables/five-things-office-preview.webp",
-        files: [{ label: "Open the page", file: "five-things-office.pdf" }],
+        files: [{ label: "Download", file: "five-things-office.pdf" }],
       },
       {
-        title: "Check AI in 3 steps",
-        text: "For the whole team, before anyone sends an AI draft.",
+        title: "A poster for the noticeboard",
+        text: "What never to paste into AI. Ask your office before you put it up.",
+        image: "/printables/noticeboard-office-preview.webp",
+        files: [{ label: "Download", file: "noticeboard-office.pdf" }],
+      },
+      {
+        title: "A poster for your team",
+        text: "Three checks before anyone sends a letter AI helped to write.",
         image: "/printables/check-ai-office-preview.webp",
-        files: [{ label: "Open the poster", file: "check-ai-office.pdf" }],
+        files: [{ label: "Download", file: "check-ai-office.pdf" }],
       },
     ],
   },

@@ -87,8 +87,10 @@ export function clearProgress() {
   } catch {}
 }
 
+// Each path reports under its own name, taken from the address: /for/<name>/...
 export function track(name: string, params: Record<string, string>) {
   if (typeof window !== "undefined" && typeof window.gtag === "function") {
-    window.gtag("event", name, { path: "office-and-bank-staff", ...params });
+    const role = window.location.pathname.split("/")[2] ?? "";
+    window.gtag("event", name, { path: role, role, ...params });
   }
 }
